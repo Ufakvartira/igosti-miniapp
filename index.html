@@ -1,0 +1,1419 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Снять квартиру посуточно в Уфе от собственника — iГости | Без комиссии</title>
+  <meta name="description" content="Квартиры и студии посуточно в центре Уфы (Советский район) от собственника iГости. Бесконтактное заселение 24/7, Wi-Fi, отчётные документы, залог 2 500 ₽. Онлайн-бронь без комиссий." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://igosti.ru/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:site_name" content="iГости" />
+  <meta property="og:title" content="Снять квартиру посуточно в Уфе от собственника — iГости" />
+  <meta property="og:description" content="5 дизайнерских квартир и студий посуточно в центре Уфы. Самозаселение 24/7, отчётные документы, скидки 5–10% постоянным гостям." />
+  <meta property="og:url" content="https://igosti.ru/" />
+  <meta property="og:image" content="images/zhkvartira.webp" />
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "iГости — Квартиры посуточно в Уфе",
+  "description": "Квартиры и студии посуточно в центре Уфы (Советский район) от собственника без посредников и скрытых комиссий. Бесконтактное заселение 24/7, Wi-Fi, отчётные документы.",
+  "url": "https://igosti.ru/",
+  "telephone": "+7-927-337-94-36",
+  "email": "ufakvartiravip@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "бульвар Ибрагимова, 90/2",
+    "addressLocality": "Уфа",
+    "addressRegion": "Республика Башкортостан",
+    "addressCountry": "RU"
+  },
+  "checkinTime": "14:00",
+  "checkoutTime": "12:00",
+  "sameAs": [
+    "https://yandex.ru/maps/org/igosti/225686890487/reviews/"
+  ]
+}
+  </script>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: #EFECE6;
+      color: #18181B;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .safe-bottom { padding-bottom: env(safe-area-inset-bottom, 0px); }
+    .sheet-enter {
+      animation: sheetUp 0.24s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes sheetUp {
+      from { transform: translateY(100%); opacity: 0.6; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    .fade-in {
+      animation: fadeIn 0.2s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .toast-enter {
+      animation: toastPop 0.22s ease-out forwards;
+    }
+    @keyframes toastPop {
+      from { opacity: 0; transform: translate(-50%, 16px); }
+      to { opacity: 1; transform: translate(-50%, 0); }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex justify-center">
+  <!-- App Shell (Phone frame on desktop, full width on mobile) -->
+  <div id="app" class="w-full max-w-md min-h-screen bg-[#FAF9F6] shadow-2xl flex flex-col relative overflow-x-hidden">
+
+    <!-- Top Header -->
+    <header class="sticky top-0 z-30 bg-[#FAF9F6]/95 backdrop-blur-md border-b border-stone-200/80 px-4 py-3 flex items-center justify-between">
+      <button type="button" id="logoBtn" class="flex items-center gap-2.5 text-left">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-[#C26D3A] to-[#9A4F24] text-white flex items-center justify-center font-extrabold text-sm shadow-sm">
+          iГ
+        </div>
+        <div>
+          <div class="font-extrabold text-[15px] leading-tight tracking-tight text-zinc-900">iГости</div>
+          <div class="text-[11px] text-stone-500 leading-tight">Уфа • Прямая бронь</div>
+        </div>
+      </button>
+      <div class="flex items-center gap-2">
+        <button type="button" id="openFavoritesBtn" class="relative w-9 h-9 rounded-full bg-white border border-stone-200 flex items-center justify-center text-stone-700 hover:border-[#C26D3A] transition" aria-label="Избранное">
+          <i data-lucide="heart" class="w-4 h-4"></i>
+          <span id="favBadge" class="hidden absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-[#C26D3A] text-white text-[10px] font-bold flex items-center justify-center">0</span>
+        </button>
+        <a href="tel:+79273379436" class="w-9 h-9 rounded-full bg-zinc-900 text-white flex items-center justify-center hover:bg-zinc-800 transition" aria-label="Позвонить">
+          <i data-lucide="phone" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Scroll Area -->
+    <main id="mainContent" class="flex-1 pb-24">
+
+      <!-- TAB 1: APARTMENTS (Catalog) -->
+      <section id="tab-apartments" class="fade-in">
+        <!-- Hero Banner -->
+        <div class="px-4 pt-4">
+          <div class="rounded-2xl bg-gradient-to-br from-zinc-900 via-zinc-800 to-[#4A2E1E] text-white p-4 relative overflow-hidden shadow-md">
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/15 backdrop-blur-sm text-[11px] font-semibold text-amber-200 mb-2.5">
+              <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+              Выгода до 30% без комиссий
+            </div>
+            <h1 class="text-lg font-extrabold leading-snug tracking-tight">
+              Уютные квартиры посуточно в центре Уфы
+            </h1>
+            <p class="text-xs text-stone-300 mt-1.5 leading-relaxed">
+              Аренда от собственника в Советском районе без посредников. Бесконтактное заселение 24/7 по коду, отчётные документы для командировочных.
+            </p>
+            <a href="https://homereserve.ru/dk4VgwZI69" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex items-center justify-center gap-1.5 w-full py-2.5 px-3 rounded-xl bg-[#C26D3A] hover:bg-[#A85B2E] text-white text-xs font-bold transition shadow-sm">
+              <span>Выбрать даты и забронировать онлайн</span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </a>
+            <div class="grid grid-cols-3 gap-2 mt-3 pt-3 border-t border-white/15 text-[11px]">
+              <div class="flex items-center gap-1.5">
+                <i data-lucide="key-round" class="w-3.5 h-3.5 text-amber-300 shrink-0"></i>
+                <span class="text-stone-100">Заезд 24/7</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <i data-lucide="file-text" class="w-3.5 h-3.5 text-amber-300 shrink-0"></i>
+                <span class="text-stone-100">Отчётные док.</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <i data-lucide="percent" class="w-3.5 h-3.5 text-amber-300 shrink-0"></i>
+                <span class="text-stone-100">Скидки 5–10%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Dates & Guests Bar -->
+        <div class="px-4 mt-3">
+          <div class="bg-white rounded-2xl border border-stone-200 p-3 shadow-sm">
+            <div class="grid grid-cols-2 gap-2">
+              <label class="block">
+                <span class="text-[10px] font-semibold uppercase tracking-wider text-stone-400">Заезд</span>
+                <input type="date" id="checkInInput" class="mt-0.5 w-full text-xs font-semibold text-zinc-900 bg-stone-50 border border-stone-200 rounded-xl px-2.5 py-2 focus:outline-none focus:border-[#C26D3A]" />
+              </label>
+              <label class="block">
+                <span class="text-[10px] font-semibold uppercase tracking-wider text-stone-400">Выезд</span>
+                <input type="date" id="checkOutInput" class="mt-0.5 w-full text-xs font-semibold text-zinc-900 bg-stone-50 border border-stone-200 rounded-xl px-2.5 py-2 focus:outline-none focus:border-[#C26D3A]" />
+              </label>
+            </div>
+            <div class="mt-2.5 flex items-center justify-between gap-2 pt-2.5 border-t border-stone-100">
+              <div class="flex items-center gap-2">
+                <span class="text-xs text-stone-600 font-medium">Гости:</span>
+                <div class="inline-flex items-center rounded-xl border border-stone-200 bg-stone-50">
+                  <button type="button" id="guestsMinus" class="w-7 h-7 flex items-center justify-center text-stone-700 hover:bg-stone-200/70 rounded-l-xl font-bold" aria-label="Меньше гостей">−</button>
+                  <span id="guestsCount" class="w-6 text-center text-xs font-bold text-zinc-900">2</span>
+                  <button type="button" id="guestsPlus" class="w-7 h-7 flex items-center justify-center text-stone-700 hover:bg-stone-200/70 rounded-r-xl font-bold" aria-label="Больше гостей">+</button>
+                </div>
+              </div>
+              <div id="nightsLabel" class="text-[11px] font-semibold text-[#9A4F24] bg-amber-50 px-2.5 py-1 rounded-full">
+                2 ночи
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="mt-3 px-4">
+          <div class="flex gap-1.5 overflow-x-auto no-scrollbar pb-1" id="guestFilters">
+            <button type="button" data-guest-filter="all" class="filter-chip shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold border transition bg-zinc-900 text-white border-zinc-900">Все (5)</button>
+            <button type="button" data-guest-filter="2" class="filter-chip shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold border transition bg-white text-stone-700 border-stone-200">1–2 гостя</button>
+            <button type="button" data-guest-filter="3" class="filter-chip shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold border transition bg-white text-stone-700 border-stone-200">3–4 гостя</button>
+            <button type="button" data-guest-filter="fav" class="filter-chip shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold border transition bg-white text-stone-700 border-stone-200">♥ Избранное</button>
+          </div>
+          <div class="flex gap-1.5 overflow-x-auto no-scrollbar mt-1.5 pb-1" id="addressFilters">
+            <button type="button" data-addr-filter="all" class="addr-chip shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-medium border transition bg-amber-50 text-[#9A4F24] border-amber-200">Все адреса</button>
+            <button type="button" data-addr-filter="156Ж" class="addr-chip shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-medium border transition bg-white text-stone-600 border-stone-200">Пархоменко 156Ж</button>
+            <button type="button" data-addr-filter="156А" class="addr-chip shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-medium border transition bg-white text-stone-600 border-stone-200">Пархоменко 156А</button>
+            <button type="button" data-addr-filter="90/2" class="addr-chip shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-medium border transition bg-white text-stone-600 border-stone-200">Ибрагимова 90/2</button>
+          </div>
+        </div>
+
+        <!-- Preview Note -->
+        <div class="px-4 mt-2.5">
+          <div class="flex items-start gap-2 text-[11px] text-stone-500 bg-stone-100/90 border border-stone-200/70 rounded-xl px-3 py-2">
+            <i data-lucide="info" class="w-3.5 h-3.5 text-[#C26D3A] shrink-0 mt-0.5"></i>
+            <span>Добавлены обновлённые реальные фото всех 5 квартир с новогодней атмосферой. Живой календарь и цены открываются в модуле HomeReserve.</span>
+          </div>
+        </div>
+
+        <!-- Apartments List -->
+        <div class="px-4 mt-3.5 flex items-baseline justify-between gap-2">
+          <h2 class="text-sm font-extrabold text-zinc-900 tracking-tight">Квартиры и студии посуточно в Уфе</h2>
+          <span class="text-[11px] text-stone-500 font-medium shrink-0">от собственника</span>
+        </div>
+        <div id="apartmentsList" class="px-4 mt-2.5 space-y-3.5"></div>
+      </section>
+
+      <!-- TAB 2: SERVICES & LOYALTY -->
+      <section id="tab-services" class="hidden fade-in px-4 pt-4 space-y-3.5">
+        <div>
+          <h2 class="text-lg font-extrabold text-zinc-900">Услуги и привилегии</h2>
+          <p class="text-xs text-stone-500 mt-0.5">Сделаем поездку в Уфу ещё удобнее и выгоднее</p>
+        </div>
+
+        <!-- Loyalty Card -->
+        <div class="rounded-2xl bg-gradient-to-br from-[#C26D3A] to-[#8C431C] text-white p-4 shadow-md">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-100">Программа лояльности</span>
+            <i data-lucide="award" class="w-5 h-5 text-amber-200"></i>
+          </div>
+          <h3 class="text-base font-extrabold mt-1.5">Скидки постоянным гостям</h3>
+          <div class="grid grid-cols-2 gap-2.5 mt-3">
+            <div class="bg-white/15 backdrop-blur-sm rounded-xl p-3">
+              <div class="text-2xl font-extrabold">−5%</div>
+              <div class="text-[11px] text-amber-50 mt-0.5">на 2-е проживание</div>
+            </div>
+            <div class="bg-white/15 backdrop-blur-sm rounded-xl p-3">
+              <div class="text-2xl font-extrabold">−10%</div>
+              <div class="text-[11px] text-amber-50 mt-0.5">на 3-е и все последующие</div>
+            </div>
+          </div>
+          <button type="button" id="loyaltyBookBtn" class="mt-3 w-full py-2.5 rounded-xl bg-white text-[#8C431C] font-bold text-xs hover:bg-amber-50 transition">
+            Забронировать напрямую
+          </button>
+        </div>
+
+        <!-- Extra Services -->
+        <div class="space-y-2.5">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-stone-500">Дополнительные услуги</h3>
+
+          <div class="bg-white rounded-2xl border border-stone-200 p-3.5 shadow-sm flex items-start gap-3">
+            <div class="w-11 h-11 rounded-xl bg-amber-50 text-[#C26D3A] flex items-center justify-center shrink-0">
+              <i data-lucide="map-pinned" class="w-5 h-5"></i>
+            </div>
+            <div class="flex-1 min-w-0">
+              <h4 class="font-bold text-sm text-zinc-900">Экскурсия по городу Уфа</h4>
+              <p class="text-xs text-stone-500 mt-0.5 leading-relaxed">Знакомство с историческим центром, смотровыми площадками и главными точками города.</p>
+              <button type="button" data-service="Экскурсия по городу Уфа" class="service-req-btn mt-2.5 inline-flex items-center gap-1.5 text-xs font-bold text-[#C26D3A] hover:underline">
+                Оставить заявку <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-stone-200 p-3.5 shadow-sm flex items-start gap-3">
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0">
+              <i data-lucide="bike" class="w-5 h-5"></i>
+            </div>
+            <div class="flex-1 min-w-0">
+              <h4 class="font-bold text-sm text-zinc-900">Прокат велосипедов</h4>
+              <p class="text-xs text-stone-500 mt-0.5 leading-relaxed">Удобный способ исследовать парки и набережные Уфы в хорошую погоду.</p>
+              <button type="button" data-service="Прокат велосипедов" class="service-req-btn mt-2.5 inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 hover:underline">
+                Оставить заявку <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Perks Grid -->
+        <div class="space-y-2.5">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-stone-500">Почему выбирают iГости</h3>
+          <div class="grid grid-cols-2 gap-2.5">
+            <div class="bg-white rounded-2xl border border-stone-200 p-3">
+              <i data-lucide="lock-open" class="w-4 h-4 text-[#C26D3A] mb-1.5"></i>
+              <div class="font-bold text-xs">Дистанционный заезд</div>
+              <div class="text-[11px] text-stone-500 mt-0.5">Личный код от замка в любое время суток</div>
+            </div>
+            <div class="bg-white rounded-2xl border border-stone-200 p-3">
+              <i data-lucide="map-pin" class="w-4 h-4 text-[#C26D3A] mb-1.5"></i>
+              <div class="font-bold text-xs">Центр Уфы</div>
+              <div class="text-[11px] text-stone-500 mt-0.5">Рядом парки, кафе, деловые центры</div>
+            </div>
+            <div class="bg-white rounded-2xl border border-stone-200 p-3">
+              <i data-lucide="briefcase" class="w-4 h-4 text-[#C26D3A] mb-1.5"></i>
+              <div class="font-bold text-xs">Для работы</div>
+              <div class="text-[11px] text-stone-500 mt-0.5">Отчётные документы по запросу, Wi-Fi</div>
+            </div>
+            <div class="bg-white rounded-2xl border border-stone-200 p-3">
+              <i data-lucide="home" class="w-4 h-4 text-[#C26D3A] mb-1.5"></i>
+              <div class="font-bold text-xs">Полная комплектация</div>
+              <div class="text-[11px] text-stone-500 mt-0.5">Техника, стиральная машина, утюг без доплат</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: REVIEWS & CONTACTS -->
+      <section id="tab-contacts" class="hidden fade-in px-4 pt-4 space-y-3.5">
+        <div>
+          <h2 class="text-lg font-extrabold text-zinc-900">Отзывы и контакты</h2>
+          <p class="text-xs text-stone-500 mt-0.5">Прямая связь с командой iГости без посредников</p>
+        </div>
+
+        <!-- Yandex Reviews Card -->
+        <div class="bg-white rounded-2xl border border-stone-200 p-4 shadow-sm">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <div class="inline-flex items-center gap-1 text-amber-500 mb-1">
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              </div>
+              <h3 class="font-bold text-sm text-zinc-900">Отзывы гостей на Яндекс Картах</h3>
+              <p class="text-xs text-stone-500 mt-0.5">16 проверенных отзывов по адресу бульвар Ибрагимова, 90/2</p>
+            </div>
+            <div class="w-10 h-10 rounded-xl bg-red-50 text-red-600 flex items-center justify-center shrink-0 font-extrabold text-sm">Я</div>
+          </div>
+          <a href="https://yandex.ru/maps/org/igosti/225686890487/reviews/" target="_blank" rel="noopener noreferrer" class="mt-3 w-full py-2.5 px-3 rounded-xl bg-zinc-900 text-white text-xs font-bold flex items-center justify-center gap-2 hover:bg-zinc-800 transition">
+            <span>Читать отзывы на Яндекс Картах</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+
+        <!-- Direct Contacts -->
+        <div class="bg-white rounded-2xl border border-stone-200 divide-y divide-stone-100 shadow-sm">
+          <div class="p-3.5 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="w-9 h-9 rounded-xl bg-stone-100 flex items-center justify-center text-stone-700 shrink-0">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+              </div>
+              <div class="min-w-0">
+                <div class="text-[11px] text-stone-400 font-medium">Телефон / MAX</div>
+                <div class="text-sm font-bold text-zinc-900 truncate">+7 (927) 337-94-36</div>
+              </div>
+            </div>
+            <button type="button" id="copyPhoneBtn" class="px-2.5 py-1.5 rounded-lg bg-stone-100 hover:bg-stone-200 text-xs font-semibold text-stone-700 shrink-0 transition">
+              Копировать
+            </button>
+          </div>
+          <div class="p-3.5 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-stone-100 flex items-center justify-center text-stone-700 shrink-0">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+            </div>
+            <div class="min-w-0">
+              <div class="text-[11px] text-stone-400 font-medium">Почта</div>
+              <a href="mailto:ufakvartiravip@gmail.com" class="text-sm font-semibold text-[#C26D3A] hover:underline truncate block">ufakvartiravip@gmail.com</a>
+            </div>
+          </div>
+          <div class="p-3.5 flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-stone-100 flex items-center justify-center text-stone-700 shrink-0">
+              <i data-lucide="map-pin" class="w-4 h-4"></i>
+            </div>
+            <div class="min-w-0">
+              <div class="text-[11px] text-stone-400 font-medium">Основной адрес</div>
+              <div class="text-xs font-semibold text-zinc-900">г. Уфа, бульвар Ибрагимова, 90/2</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Callback Form -->
+        <div class="bg-white rounded-2xl border border-stone-200 p-4 shadow-sm">
+          <h3 class="font-bold text-sm text-zinc-900">Заказать обратный звонок</h3>
+          <p class="text-xs text-stone-500 mt-0.5">Подберём свободную квартиру под ваши даты</p>
+          <form id="callbackForm" class="mt-3 space-y-2.5">
+            <input type="text" id="cbName" required placeholder="Ваше имя" class="w-full px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-medium focus:outline-none focus:border-[#C26D3A]" />
+            <input type="tel" id="cbPhone" required placeholder="+7 (___) ___-__-__" class="w-full px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-medium focus:outline-none focus:border-[#C26D3A]" />
+            <textarea id="cbNote" rows="2" placeholder="Пожелания по датам или квартире (необязательно)" class="w-full px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-medium focus:outline-none focus:border-[#C26D3A] resize-none"></textarea>
+            <label class="flex items-start gap-2 text-[11px] text-stone-500">
+              <input type="checkbox" id="cbConsent" required class="mt-0.5 accent-[#C26D3A]" />
+              <span>Согласен на обработку персональных данных в соответствии с политикой конфиденциальности</span>
+            </label>
+            <button type="submit" class="w-full py-2.5 rounded-xl bg-[#C26D3A] hover:bg-[#A85B2E] text-white text-xs font-bold transition shadow-sm">
+              Отправить запрос
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- TAB 4: GUEST GUIDE HANDOFF -->
+      <section id="tab-guide" class="hidden fade-in px-4 pt-4 space-y-3.5">
+        <div class="rounded-2xl bg-white border border-stone-200 p-4 shadow-sm">
+          <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold mb-2">
+            <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+            Для подтверждённых гостей
+          </div>
+          <h2 class="text-lg font-extrabold text-zinc-900">Бот «Гид гостя» в MAX</h2>
+          <p class="text-xs text-stone-500 mt-1 leading-relaxed">
+            Если вы уже забронировали квартиру, перейдите в «Гид гостя» для оформления договора, оплаты, получения личного кода от замка TTLock, пароля Wi-Fi и инструкций по заселению.
+          </p>
+        </div>
+
+        <div id="guideLinksList" class="space-y-2.5"></div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-40 bg-white/95 backdrop-blur-md border-t border-stone-200 safe-bottom">
+      <div class="grid grid-cols-4 h-16">
+        <button type="button" data-tab="apartments" class="nav-btn flex flex-col items-center justify-center gap-1 text-[#C26D3A]">
+          <i data-lucide="home" class="w-5 h-5"></i>
+          <span class="text-[10px] font-bold">Квартиры</span>
+        </button>
+        <button type="button" data-tab="services" class="nav-btn flex flex-col items-center justify-center gap-1 text-stone-400">
+          <i data-lucide="sparkles" class="w-5 h-5"></i>
+          <span class="text-[10px] font-semibold">Услуги</span>
+        </button>
+        <button type="button" data-tab="contacts" class="nav-btn flex flex-col items-center justify-center gap-1 text-stone-400">
+          <i data-lucide="star" class="w-5 h-5"></i>
+          <span class="text-[10px] font-semibold">Отзывы</span>
+        </button>
+        <button type="button" data-tab="guide" class="nav-btn flex flex-col items-center justify-center gap-1 text-stone-400">
+          <i data-lucide="key-round" class="w-5 h-5"></i>
+          <span class="text-[10px] font-semibold">Гид гостя</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Apartment Detail Bottom Sheet -->
+    <div id="detailModal" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-[2px] flex items-end justify-center">
+      <div class="sheet-enter w-full max-w-md max-h-[90vh] bg-[#FAF9F6] rounded-t-3xl overflow-hidden flex flex-col shadow-2xl">
+        <div id="detailBody" class="overflow-y-auto flex-1"></div>
+        <div id="detailFooter" class="p-3.5 bg-white border-t border-stone-200 flex items-center gap-2.5 safe-bottom"></div>
+      </div>
+    </div>
+
+    <!-- Booking / Service Modal -->
+    <div id="bookingModal" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-[2px] flex items-end justify-center">
+      <div class="sheet-enter w-full max-w-md max-h-[92vh] bg-white rounded-t-3xl overflow-hidden flex flex-col shadow-2xl">
+        <div class="px-4 py-3.5 border-b border-stone-200 flex items-center justify-between">
+          <div>
+            <h3 id="bookingModalTitle" class="font-extrabold text-sm text-zinc-900">Бронирование</h3>
+            <p id="bookingModalSubtitle" class="text-[11px] text-stone-500"></p>
+          </div>
+          <button type="button" id="closeBookingModal" class="w-8 h-8 rounded-full bg-stone-100 flex items-center justify-center text-stone-600" aria-label="Закрыть">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+        <div id="bookingModalBody" class="p-4 overflow-y-auto flex-1 safe-bottom"></div>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="hidden fixed bottom-20 left-1/2 -translate-x-1/2 z-[60] max-w-[90%] bg-zinc-900 text-white text-xs font-semibold px-4 py-2.5 rounded-full shadow-lg flex items-center gap-2 whitespace-nowrap">
+      <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+      <span id="toastText"></span>
+    </div>
+
+  </div>
+
+  <script>
+    const APARTMENTS = [
+          {
+                "id": "apt_1",
+                "code": "Жквартира",
+                "title": "Просторная 1-комнатная квартира в центре Уфы",
+                "description": "Уютное жильё 46 м² от собственника без посредников и переплат. 2 этаж из 14, лифт, тихая лоджия во двор. Квартира полностью автономна (своя кухня, санузел, лоджия и отдельная дверь под ключ; общий только тамбурный коридор с соседней студией).",
+                "address": "г. Уфа, ул. Пархоменко, 156Ж",
+                "addrKey": "156Ж",
+                "area": "46 м²",
+                "floor": "2 этаж из 14",
+                "maxGuests": 4,
+                "deposit": "2 500 ₽",
+                "checkIn": "с 14:00",
+                "checkOut": "до 12:00",
+                "badge": "Лоджия • Алиса",
+                "image": "images/zhkvartira.webp",
+                "botUrl": "https://max.ru/id771001284350_bot?start=apt_1",
+                "amenities": [
+                      "Лоджия во двор",
+                      "Яндекс Алиса",
+                      "Кондиционер",
+                      "Wi-Fi",
+                      "ЖК-телевизор",
+                      "Стиральная машина",
+                      "Варочная панель",
+                      "СВЧ-печь",
+                      "Холодильник",
+                      "Электрочайник",
+                      "Водонагреватель",
+                      "Утюг и доска",
+                      "Фен",
+                      "Лифт",
+                      "Парковка во дворе",
+                      "Можно с детьми"
+                ],
+                "sections": [
+                      {
+                            "title": "Спальные места (до 4 гостей)",
+                            "items": [
+                                  "Большая двуспальная кровать",
+                                  "Удобный двуспальный диван",
+                                  "Свежее постельное бельё и комплект полотенец включены"
+                            ]
+                      },
+                      {
+                            "title": "Оснащение и комфорт",
+                            "items": [
+                                  "Кухня: варочная панель, микроволновка, холодильник, электрочайник, посуда и приборы",
+                                  "ЖК-телевизор и колонка Яндекс Алиса с оплаченной подпиской",
+                                  "Бесплатный Wi-Fi, кондиционер, водонагреватель",
+                                  "Стиральная машина, сушилка, утюг с гладильной доской, фен, средства гигиены",
+                                  "Детская и спортивная площадки во дворе"
+                            ]
+                      },
+                      {
+                            "title": "Локация — всё рядом",
+                            "items": [
+                                  "Парк им. И. Якутова с озером, «Огни Уфы» и «Уфа-Арена» — около 10 минут пешком",
+                                  "ТЦ «ЯЙ», супермаркеты, кафе, кофейни, фитнес-клубы рядом с домом",
+                                  "В соседнем доме (Пархоменко, 156Г) — пункты выдачи OZON и Wildberries",
+                                  "Удобная развязка в сторону проспекта Октября и ж/д вокзала"
+                            ]
+                      },
+                      {
+                            "title": "Условия заселения (без хозяев)",
+                            "items": [
+                                  "Бесконтактное заселение после 14:00, выезд до 12:00",
+                                  "Отчётные документы для командировки, возможна помесячная аренда",
+                                  "Залог: 2 500 ₽ (возвращается при выезде)",
+                                  "Бесплатная парковка во дворе (при наличии мест)",
+                                  "Можно с детьми. Курение, вечеринки и животные запрещены"
+                            ]
+                      }
+                ]
+          },
+          {
+                "id": "apt_2",
+                "code": "Жстудия",
+                "title": "Уютная лофт-студия с кирпичной стеной",
+                "description": "Стильный лофт-интерьер 28 м² напрямую от хозяина — без посредников и комиссий. Полностью автономная студия (своя кухня, полноценная ванная и отдельная дверь под ключ; общий только коридор с соседней квартирой). 2 этаж из 14, лифт, тихий вид во двор.",
+                "address": "г. Уфа, ул. Пархоменко, 156Ж",
+                "addrKey": "156Ж",
+                "area": "28 м²",
+                "floor": "2 этаж из 14",
+                "maxGuests": 3,
+                "deposit": "2 500 ₽",
+                "checkIn": "с 14:00",
+                "checkOut": "до 12:00",
+                "badge": "Лофт • Кофеварка",
+                "image": "images/zhstudiya.webp",
+                "botUrl": "https://max.ru/id771001284350_bot?start=apt_2",
+                "amenities": [
+                      "Яндекс Алиса",
+                      "Кофеварка",
+                      "Кондиционер",
+                      "Wi-Fi",
+                      "Индукционная плита",
+                      "СВЧ-печь",
+                      "Холодильник",
+                      "Стиральная машина",
+                      "Водонагреватель",
+                      "Утюг",
+                      "Фен",
+                      "Лифт",
+                      "Парковка",
+                      "Можно с детьми"
+                ],
+                "sections": [
+                      {
+                            "title": "Спальные места (до 3 гостей)",
+                            "items": [
+                                  "Двуспальная кровать с ортопедическим матрасом",
+                                  "Раскладное кресло-кровать",
+                                  "Чистое постельное бельё и свежие полотенца"
+                            ]
+                      },
+                      {
+                            "title": "Кухня и техника",
+                            "items": [
+                                  "Индукционная плита, микроволновка, холодильник, капельная кофеварка, электрочайник, посуда",
+                                  "Телевизор с Яндекс Алисой (голосовое управление, фильмы, музыка) и быстрый Wi-Fi",
+                                  "Кондиционер, водонагреватель, стиральная машина, фен, утюг",
+                                  "Полноценная ванная комната, средства гигиены, вместительные шкафы"
+                            ]
+                      },
+                      {
+                            "title": "Локация и инфраструктура",
+                            "items": [
+                                  "«Уфа-Арена», «Огни Уфы», Парк Якутова и сквер рядом с домом",
+                                  "Для деловых поездок: Аттестационный центр НАКС, банки, офисы и бизнес-центры",
+                                  "Гипермаркет «Лента», ТЦ «ЯЙ», ТК «Центральный», аптеки, кафе и бизнес-ланчи",
+                                  "В соседнем доме (Пархоменко, 156Г) открыты OZON и Wildberries",
+                                  "Удобный выезд к проспекту Октября и ж/д вокзалу, бесплатная парковка на улице"
+                            ]
+                      },
+                      {
+                            "title": "Условия проживания (без хозяев)",
+                            "items": [
+                                  "Бесконтактный заезд с 14:00, выезд до 12:00",
+                                  "Отчётные документы по запросу, возможна помесячная аренда",
+                                  "Залог: 2 500 ₽ (возвращается при выезде)",
+                                  "Можно с детьми. Курение, вечеринки и животные запрещены"
+                            ]
+                      }
+                ]
+          },
+          {
+                "id": "apt_3",
+                "code": "Grand&Grand",
+                "title": "2-комнатная квартира Color-Block в центре Уфы",
+                "description": "Дизайнерский интерьер в стиле Color-Block с башкирским колоритом и неоновой вывеской «Рәхим итегез» («Добро пожаловать»). 46 м², 8 этаж из 33, лифт, окна на улицу и во двор. Без посредников и скрытых комиссий.",
+                "address": "г. Уфа, бульвар Ибрагимова, 90/2",
+                "addrKey": "90/2",
+                "area": "46 м²",
+                "floor": "8 этаж из 33",
+                "maxGuests": 4,
+                "deposit": "2 500 ₽",
+                "checkIn": "с 14:00",
+                "checkOut": "до 12:00",
+                "badge": "2-комн. • Посудомойка",
+                "image": "images/grand-grand.webp",
+                "botUrl": "https://max.ru/id771001284350_bot?start=apt_3",
+                "amenities": [
+                      "Посудомоечная машина",
+                      "Рабочее место у окна",
+                      "Ретро-холодильник",
+                      "Кондиционер",
+                      "Wi-Fi",
+                      "Кабельное ТВ",
+                      "Стиральная машина",
+                      "Плита и СВЧ",
+                      "Водонагреватель",
+                      "Утюг",
+                      "Фен",
+                      "OZON/WB в доме",
+                      "Парковка",
+                      "Можно с детьми"
+                ],
+                "sections": [
+                      {
+                            "title": "Спальные места (до 4 гостей)",
+                            "items": [
+                                  "Основная спальня: большая кровать King-size у акцентной синей стены",
+                                  "Вторая комната/зона: две удобные односпальные кровати для коллег, друзей или детей"
+                            ]
+                      },
+                      {
+                            "title": "Что есть в квартире",
+                            "items": [
+                                  "Фотогеничная кухня: плита, микроволновка, ретро-холодильник, вся необходимая посуда",
+                                  "Стильная ванная в отделке терраццо: белоснежная сантехника, фен, средства гигиены",
+                                  "Рабочее место у окна с видом на город — удобно для ноутбука и удалённой работы",
+                                  "Кондиционер, водонагреватель, стиральная и посудомоечная машины, утюг",
+                                  "Быстрый Wi-Fi, телевизор с кабельным/цифровым ТВ, свежее бельё и полотенца"
+                            ]
+                      },
+                      {
+                            "title": "Локация — самый центр Уфы",
+                            "items": [
+                                  "Рядом: «Уфа-Арена», «Огни Уфы», «Колизей», Парк Якутова и зелёный сквер",
+                                  "Для деловых поездок: Аттестационный центр НАКС, бизнес-центры, банки и офисы",
+                                  "Гипермаркет «Лента», ТЦ «ЯЙ», ТК «Центральный», аптеки, кафе и рестораны у дома",
+                                  "В самом доме открыты пункты выдачи OZON и Wildberries",
+                                  "Удобный выезд на проспект Октября и к ж/д вокзалу, бесплатная парковка на улице"
+                            ]
+                      },
+                      {
+                            "title": "Условия проживания (самозаселение 24/7)",
+                            "items": [
+                                  "Заезд с 14:00, выезд до 12:00 (ранний/поздний — по договорённости)",
+                                  "Бесконтактное заселение по коду, без ожидания с ключами",
+                                  "Отчётные документы для командировочных, возможна помесячная аренда",
+                                  "Залог: 2 500 ₽ (возвращается после выезда)",
+                                  "Можно с детьми. Курение, вечеринки и животные запрещены"
+                            ]
+                      }
+                ]
+          },
+          {
+                "id": "apt_4",
+                "code": "Черника",
+                "title": "Стильная студия с дизайнерским ремонтом",
+                "description": "Стильная квартира-студия 20 м² от собственника без посредников и лишних доплат. 2 этаж из 25, лифт, окна на улицу и во двор. Отличный вариант для командировки, поездки вдвоём или короткого отпуска.",
+                "address": "г. Уфа, ул. Пархоменко, 156А",
+                "addrKey": "156А",
+                "area": "20 м²",
+                "floor": "2 этаж из 25",
+                "maxGuests": 2,
+                "deposit": "2 500 ₽",
+                "checkIn": "с 15:00",
+                "checkOut": "до 13:00",
+                "badge": "Выезд до 13:00",
+                "image": "images/chernika.webp",
+                "botUrl": "https://max.ru/id771001284350_bot?start=apt_4",
+                "amenities": [
+                      "Стабильный Wi-Fi",
+                      "Столик у окна",
+                      "Кондиционер",
+                      "Кабельное ТВ",
+                      "Стиральная машина",
+                      "Плита и СВЧ",
+                      "Холодильник",
+                      "Электрочайник",
+                      "Водонагреватель",
+                      "Утюг",
+                      "Фен",
+                      "Лифт",
+                      "Ростовое зеркало",
+                      "Парковка"
+                ],
+                "sections": [
+                      {
+                            "title": "Внутри квартиры (до 2 гостей)",
+                            "items": [
+                                  "Большая двуспальная кровать с мягким изголовьем, акцентная стена и свет бра",
+                                  "Кухня: холодильник, плита, микроволновка, электрочайник, красивая посуда для завтраков",
+                                  "Ванная: отделка плиткой терраццо в оливковых тонах, фен, полотенца, средства гигиены",
+                                  "Стиральная машина, водонагреватель, утюг, телевизор с кабельным ТВ",
+                                  "Кондиционер и стабильный быстрый Wi-Fi — удобно работать за столиком у окна",
+                                  "Просторный шкаф, большое ростовое зеркало, всегда свежее постельное бельё"
+                            ]
+                      },
+                      {
+                            "title": "Локация — самый центр Уфы",
+                            "items": [
+                                  "В шаговой доступности: «Огни Уфы», «Уфа-Арена», Парк Якутова, ТЦ «ЯЙ», рестораны и кофейни",
+                                  "Рядом: Сбербанк, Газпромбанк, Аграрный университет, отели Hilton, парковка «Гостиный двор»",
+                                  "В соседнем доме (Пархоменко, 156Г) открыты OZON и Wildberries",
+                                  "Удобный выезд в сторону проспекта Октября и ж/д вокзала, бесплатная уличная парковка"
+                            ]
+                      },
+                      {
+                            "title": "Условия проживания (самозаселение 24/7)",
+                            "items": [
+                                  "Заезд с 15:00, выезд до 13:00 (поздний выезд согласуется заранее)",
+                                  "Бесконтактное заселение по коду в любое время",
+                                  "Отчётные документы для командировочных, возможна помесячная аренда",
+                                  "Залог: 2 500 ₽ (возвращается после выезда)",
+                                  "Тишина после 23:00. Курение, вечеринки и животные запрещены"
+                            ]
+                      }
+                ]
+          },
+          {
+                "id": "apt_5",
+                "code": "Оливка",
+                "title": "Дизайнерская студия «Оливка»",
+                "description": "Стильный дизайнерский ремонт, который публиковали в интерьерном журнале. Идеальный вариант для командировки или спокойного отдыха одного гостя. 20 м², 2 этаж из 25, новый ЖК с самым большим закрытым двором в Уфе, лифт.",
+                "address": "г. Уфа, ул. Пархоменко, 156А",
+                "addrKey": "156А",
+                "area": "20 м²",
+                "floor": "2 этаж из 25",
+                "maxGuests": 1,
+                "deposit": "2 500 ₽",
+                "checkIn": "с 15:00",
+                "checkOut": "до 13:00",
+                "badge": "Выезд до 13:00 • 1 гость",
+                "image": "images/olivka.webp",
+                "botUrl": "https://max.ru/id771001284350_bot?start=apt_5",
+                "amenities": [
+                      "Стабильный Wi-Fi",
+                      "Кабельное ТВ",
+                      "Закрытый двор",
+                      "Кондиционер",
+                      "Стиральная машина",
+                      "Плита и вытяжка",
+                      "СВЧ-печь",
+                      "Холодильник",
+                      "Водонагреватель",
+                      "Утюг и доска",
+                      "Фен",
+                      "Лифт",
+                      "Парковка"
+                ],
+                "sections": [
+                      {
+                            "title": "Всё для комфортного проживания (1 гость)",
+                            "items": [
+                                  "Удобная полуторная кровать 120×200 с ортопедическим матрасом и свежим бельём",
+                                  "Полная кухня: плита, холодильник, микроволновка, вытяжка, чайник, посуда, сковорода и кастрюля",
+                                  "Ванная: фен, полотенца, шампунь и гель для душа",
+                                  "Кондиционер, водонагреватель, стиральная машина, утюг и гладильная доска",
+                                  "Стабильный Wi-Fi и кабельное ТВ (удобно работать, даже если мобильный интернет проседает)"
+                            ]
+                      },
+                      {
+                            "title": "В шаговой доступности",
+                            "items": [
+                                  "На первом этаже дома — кофейни K.A.C.O и Borisov (отличный вариант для завтрака)",
+                                  "В соседнем доме (Пархоменко, 156Г) — пункты выдачи OZON и Wildberries",
+                                  "Центр города, «Огни Уфы», «Уфа-Арена», ТЦ «ЯЙ» и Центр компетенции НАКС",
+                                  "Удобная транспортная развязка в сторону проспекта Октября и ж/д вокзала"
+                            ]
+                      },
+                      {
+                            "title": "Условия заселения (без хозяев)",
+                            "items": [
+                                  "Бесконтактный заезд по коду с 15:00, выезд до 13:00",
+                                  "Есть отчётные документы для командировочных, возможна помесячная аренда",
+                                  "Залог: 2 500 ₽ (возвращается после выезда)",
+                                  "Тишина после 23:00. Курение, вечеринки и животные запрещены"
+                            ]
+                      }
+                ]
+          }
+    ];
+
+    const state = {
+      activeTab: 'apartments',
+      guestFilter: 'all',
+      addrFilter: 'all',
+      guests: 2,
+      checkIn: '',
+      checkOut: '',
+      favorites: loadFavorites()
+    };
+
+    function loadFavorites() {
+      try {
+        const raw = localStorage.getItem('igosti_favs');
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveFavorites() {
+      try {
+        localStorage.setItem('igosti_favs', JSON.stringify(state.favorites));
+      } catch (e) {}
+    }
+
+    function formatDateISO(date) {
+      const y = date.getFullYear();
+      const m = String(date.getMonth() + 1).padStart(2, '0');
+      const d = String(date.getDate()).padStart(2, '0');
+      return `${y}-${m}-${d}`;
+    }
+
+    function initDates() {
+      const now = new Date();
+      const ci = new Date(now);
+      ci.setDate(now.getDate() + 1);
+      const co = new Date(now);
+      co.setDate(now.getDate() + 3);
+      state.checkIn = formatDateISO(ci);
+      state.checkOut = formatDateISO(co);
+      const ciEl = document.getElementById('checkInInput');
+      const coEl = document.getElementById('checkOutInput');
+      ciEl.min = formatDateISO(now);
+      ciEl.value = state.checkIn;
+      coEl.min = state.checkIn;
+      coEl.value = state.checkOut;
+      updateNightsLabel();
+    }
+
+    function getNights() {
+      if (!state.checkIn || !state.checkOut) return 1;
+      const d1 = new Date(state.checkIn);
+      const d2 = new Date(state.checkOut);
+      const diff = Math.round((d2 - d1) / (1000 * 60 * 60 * 24));
+      return diff > 0 ? diff : 0;
+    }
+
+    function pluralNights(n) {
+      const mod10 = n % 10;
+      const mod100 = n % 100;
+      if (mod10 === 1 && mod100 !== 11) return `${n} ночь`;
+      if (mod10 >= 2 && mod10 <= 4 && (mod100 < 10 || mod100 >= 20)) return `${n} ночи`;
+      return `${n} ночей`;
+    }
+
+    function updateNightsLabel() {
+      const n = getNights();
+      const el = document.getElementById('nightsLabel');
+      el.textContent = n > 0 ? pluralNights(n) : 'Выберите выезд';
+    }
+
+    let toastTimer = null;
+    function showToast(text) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastText').textContent = text;
+      toast.classList.remove('hidden');
+      toast.classList.remove('toast-enter');
+      void toast.offsetWidth;
+      toast.classList.add('toast-enter');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add('hidden'), 2600);
+    }
+
+    function updateFavBadge() {
+      const badge = document.getElementById('favBadge');
+      const count = state.favorites.length;
+      if (count > 0) {
+        badge.textContent = String(count);
+        badge.classList.remove('hidden');
+      } else {
+        badge.classList.add('hidden');
+      }
+    }
+
+    function toggleFavorite(id) {
+      const idx = state.favorites.indexOf(id);
+      if (idx >= 0) {
+        state.favorites.splice(idx, 1);
+        showToast('Убрано из избранного');
+      } else {
+        state.favorites.push(id);
+        showToast('Добавлено в избранное');
+      }
+      saveFavorites();
+      updateFavBadge();
+      renderApartments();
+    }
+
+    function getFilteredApartments() {
+      return APARTMENTS.filter((apt) => {
+        if (state.guestFilter === 'fav' && !state.favorites.includes(apt.id)) return false;
+        if (state.guestFilter === '2' && apt.maxGuests > 2) return false;
+        if (state.guestFilter === '3' && apt.maxGuests < 3) return false;
+        if (state.addrFilter !== 'all' && apt.addrKey !== state.addrFilter) return false;
+        return true;
+      });
+    }
+
+    function renderApartments() {
+      const listEl = document.getElementById('apartmentsList');
+      const items = getFilteredApartments();
+      if (items.length === 0) {
+        listEl.innerHTML = `
+          <div class="bg-white rounded-2xl border border-stone-200 p-6 text-center">
+            <div class="text-sm font-bold text-zinc-900">Нет квартир по выбранным фильтрам</div>
+            <p class="text-xs text-stone-500 mt-1">Сбросьте фильтр, чтобы увидеть все 5 объектов</p>
+            <button type="button" id="resetFiltersBtn" class="mt-3 px-4 py-2 rounded-xl bg-zinc-900 text-white text-xs font-bold">Показать все квартиры</button>
+          </div>
+        `;
+        document.getElementById('resetFiltersBtn').addEventListener('click', () => {
+          state.guestFilter = 'all';
+          state.addrFilter = 'all';
+          syncFilterChips();
+          renderApartments();
+        });
+        return;
+      }
+
+      listEl.innerHTML = items.map((apt) => {
+        const isFav = state.favorites.includes(apt.id);
+        const topTags = apt.amenities.slice(0, 3).map(a => `<span class="px-2 py-0.5 rounded-md bg-stone-100 text-stone-600 text-[10px] font-medium">${a}</span>`).join('');
+        return `
+          <article class="bg-white rounded-2xl border border-stone-200/90 overflow-hidden shadow-sm transition hover:shadow-md">
+            <div class="relative aspect-[4/3] bg-stone-200 cursor-pointer" data-detail-id="${apt.id}">
+              <img src="${apt.image}" alt="${apt.code} — ${apt.title}, посуточно в Уфе, ${apt.address}" width="1152" height="864" loading="lazy" class="w-full h-full object-cover" />
+              <div class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-zinc-900/80 backdrop-blur-sm text-white text-[10px] font-bold">
+                ${apt.badge}
+              </div>
+              <button type="button" data-fav-id="${apt.id}" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center shadow-sm" aria-label="В избранное">
+                <i data-lucide="heart" class="w-4 h-4 ${isFav ? 'text-red-500 fill-red-500' : 'text-stone-700'}"></i>
+              </button>
+              <div class="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between">
+                <span class="px-2.5 py-1 rounded-lg bg-white/90 backdrop-blur-sm text-zinc-900 text-[11px] font-extrabold shadow-sm">
+                  ${apt.code}
+                </span>
+                <span class="px-2.5 py-1 rounded-lg bg-black/65 backdrop-blur-sm text-white text-[10px] font-semibold">
+                  ${apt.area ? apt.area + ' • ' : ''}${apt.maxGuests === 1 ? '1 гость' : 'до ' + apt.maxGuests + ' гостей'}
+                </span>
+              </div>
+            </div>
+            <div class="p-3.5">
+              <h3 class="font-bold text-sm text-zinc-900 leading-snug cursor-pointer" data-detail-id="${apt.id}">${apt.title}</h3>
+              <div class="flex items-center gap-1.5 text-[11px] text-stone-500 mt-1">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-[#C26D3A] shrink-0"></i>
+                <span class="truncate">${apt.address}</span>
+              </div>
+              <div class="flex flex-wrap gap-1 mt-2.5">${topTags}</div>
+              <div class="flex items-center justify-between gap-2 mt-3.5 pt-3 border-t border-stone-100">
+                <div>
+                  <div class="text-xs font-extrabold text-zinc-900">Цена по датам</div>
+                  <div class="text-[10px] text-stone-400">Заезд ${apt.checkIn} • выезд ${apt.checkOut}</div>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" data-detail-id="${apt.id}" class="px-3 py-2 rounded-xl bg-stone-100 hover:bg-stone-200 text-zinc-800 text-xs font-bold transition">
+                    Детали
+                  </button>
+                  <button type="button" data-book-id="${apt.id}" class="px-3.5 py-2 rounded-xl bg-[#C26D3A] hover:bg-[#A85B2E] text-white text-xs font-bold transition shadow-sm">
+                    Бронь
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderGuideLinks() {
+      const container = document.getElementById('guideLinksList');
+      container.innerHTML = APARTMENTS.map((apt) => `
+        <a href="${apt.botUrl}" target="_blank" rel="noopener noreferrer" class="bg-white rounded-2xl border border-stone-200 p-3 flex items-center gap-3 shadow-sm hover:border-[#C26D3A] transition">
+          <img src="${apt.image}" alt="${apt.code} — квартира посуточно в Уфе, ${apt.address}" width="112" height="112" loading="lazy" class="w-14 h-14 rounded-xl object-cover shrink-0" />
+          <div class="flex-1 min-w-0">
+            <div class="font-bold text-sm text-zinc-900">${apt.code}</div>
+            <div class="text-[11px] text-stone-500 truncate">${apt.address}</div>
+            <div class="text-[10px] text-emerald-700 font-semibold mt-0.5">Заезд ${apt.checkIn} • выезд ${apt.checkOut}</div>
+          </div>
+          <div class="w-8 h-8 rounded-full bg-stone-100 flex items-center justify-center text-[#C26D3A] shrink-0">
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </div>
+        </a>
+      `).join('');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function syncFilterChips() {
+      document.querySelectorAll('.filter-chip').forEach((btn) => {
+        const active = btn.dataset.guestFilter === state.guestFilter;
+        btn.className = active
+          ? 'filter-chip shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold border transition bg-zinc-900 text-white border-zinc-900'
+          : 'filter-chip shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold border transition bg-white text-stone-700 border-stone-200';
+      });
+      document.querySelectorAll('.addr-chip').forEach((btn) => {
+        const active = btn.dataset.addrFilter === state.addrFilter;
+        btn.className = active
+          ? 'addr-chip shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-medium border transition bg-amber-50 text-[#9A4F24] border-amber-200'
+          : 'addr-chip shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-medium border transition bg-white text-stone-600 border-stone-200';
+      });
+    }
+
+    function switchTab(tabName) {
+      state.activeTab = tabName;
+      ['apartments', 'services', 'contacts', 'guide'].forEach((t) => {
+        document.getElementById(`tab-${t}`).classList.toggle('hidden', t !== tabName);
+      });
+      document.querySelectorAll('.nav-btn').forEach((btn) => {
+        const active = btn.dataset.tab === tabName;
+        btn.classList.toggle('text-[#C26D3A]', active);
+        btn.classList.toggle('text-stone-400', !active);
+        const span = btn.querySelector('span');
+        span.classList.toggle('font-bold', active);
+        span.classList.toggle('font-semibold', !active);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function openDetailModal(aptId) {
+      const apt = APARTMENTS.find(a => a.id === aptId);
+      if (!apt) return;
+      const isFav = state.favorites.includes(apt.id);
+      const body = document.getElementById('detailBody');
+      const footer = document.getElementById('detailFooter');
+      body.innerHTML = `
+        <div class="relative aspect-[4/3] bg-stone-200">
+          <img src="${apt.image}" alt="${apt.code} — ${apt.title}, посуточно в Уфе, ${apt.address}" width="1152" height="864" loading="lazy" class="w-full h-full object-cover" />
+          <button type="button" id="closeDetailBtn" class="absolute top-3 left-3 w-9 h-9 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center text-zinc-900 shadow" aria-label="Закрыть">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+          <button type="button" id="detailFavBtn" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center shadow" aria-label="В избранное">
+            <i data-lucide="heart" class="w-4 h-4 ${isFav ? 'text-red-500 fill-red-500' : 'text-stone-700'}"></i>
+          </button>
+        </div>
+        <div class="p-4 space-y-4">
+          <div>
+            <div class="flex items-center gap-2 mb-1">
+              <span class="px-2 py-0.5 rounded-md bg-amber-100 text-[#9A4F24] text-[10px] font-bold">${apt.code}</span>
+              <span class="text-[11px] text-stone-500 font-medium">${apt.area ? apt.area + ' • ' : ''}${apt.maxGuests === 1 ? '1 гость' : 'до ' + apt.maxGuests + ' гостей'}</span>
+            </div>
+            <h3 class="text-base font-extrabold text-zinc-900 leading-snug">${apt.title}</h3>
+            <div class="flex items-center gap-1.5 text-xs text-stone-600 mt-1">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5 text-[#C26D3A] shrink-0"></i>
+              <span>${apt.address}</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2">
+            <div class="bg-white rounded-xl border border-stone-200 p-2.5">
+              <div class="text-[10px] text-stone-400 font-semibold uppercase">Заезд</div>
+              <div class="text-xs font-bold text-zinc-900 mt-0.5">${apt.checkIn}</div>
+            </div>
+            <div class="bg-white rounded-xl border border-stone-200 p-2.5">
+              <div class="text-[10px] text-stone-400 font-semibold uppercase">Выезд</div>
+              <div class="text-xs font-bold text-zinc-900 mt-0.5">${apt.checkOut}</div>
+            </div>
+            <div class="bg-white rounded-xl border border-stone-200 p-2.5">
+              <div class="text-[10px] text-stone-400 font-semibold uppercase">Залог</div>
+              <div class="text-xs font-bold text-zinc-900 mt-0.5">${apt.deposit}</div>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 text-[11px] text-stone-600 bg-white border border-stone-200 rounded-xl px-3 py-2">
+            <i data-lucide="building-2" class="w-3.5 h-3.5 text-[#C26D3A] shrink-0"></i>
+            <span>${apt.floor} • Бесконтактное самозаселение 24/7</span>
+          </div>
+
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-stone-400 mb-1.5">О квартире</h4>
+            <p class="text-xs text-stone-700 leading-relaxed">${apt.description}</p>
+          </div>
+
+          ${apt.sections.map(sec => `
+            <div class="bg-white rounded-2xl border border-stone-200 p-3.5">
+              <h4 class="text-xs font-extrabold text-zinc-900 mb-2">${sec.title}</h4>
+              <ul class="space-y-1.5">
+                ${sec.items.map(item => `
+                  <li class="flex items-start gap-2 text-xs text-stone-700 leading-snug">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#C26D3A] shrink-0 mt-1.5"></span>
+                    <span>${item}</span>
+                  </li>
+                `).join('')}
+              </ul>
+            </div>
+          `).join('')}
+
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-stone-400 mb-2">Ключевые удобства</h4>
+            <div class="flex flex-wrap gap-1.5">
+              ${apt.amenities.map(a => `<span class="px-2.5 py-1 rounded-lg bg-white border border-stone-200 text-[11px] font-medium text-stone-700">${a}</span>`).join('')}
+            </div>
+          </div>
+
+          <a href="${apt.botUrl}" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold">
+            <span>Уже забронировали? Открыть «Гид гостя»</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 shrink-0"></i>
+          </a>
+        </div>
+      `;
+      footer.innerHTML = `
+        <div class="min-w-0">
+          <div class="text-xs font-extrabold text-zinc-900">Прямая бронь</div>
+          <div class="text-[10px] text-emerald-700 font-semibold">До −30% без комиссии</div>
+        </div>
+        <button type="button" id="detailBookBtn" class="flex-1 py-3 rounded-xl bg-[#C26D3A] hover:bg-[#A85B2E] text-white text-xs font-bold transition shadow-sm">
+          Проверить даты и забронировать
+        </button>
+      `;
+
+      document.getElementById('detailModal').classList.remove('hidden');
+      document.getElementById('closeDetailBtn').addEventListener('click', closeDetailModal);
+      document.getElementById('detailFavBtn').addEventListener('click', () => {
+        toggleFavorite(apt.id);
+        openDetailModal(apt.id);
+      });
+      document.getElementById('detailBookBtn').addEventListener('click', () => {
+        closeDetailModal();
+        openBookingModal(apt.id);
+      });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function closeDetailModal() {
+      document.getElementById('detailModal').classList.add('hidden');
+    }
+
+    function openBookingModal(aptId, serviceName = null) {
+      const modal = document.getElementById('bookingModal');
+      const title = document.getElementById('bookingModalTitle');
+      const sub = document.getElementById('bookingModalSubtitle');
+      const body = document.getElementById('bookingModalBody');
+
+      if (serviceName) {
+        title.textContent = 'Заявка на услугу';
+        sub.textContent = serviceName;
+        body.innerHTML = `
+          <form id="serviceForm" class="space-y-3">
+            <div class="p-3 rounded-xl bg-amber-50 border border-amber-200 text-xs text-[#9A4F24] font-medium">
+              Выбрана услуга: <strong>${serviceName}</strong>
+            </div>
+            <input type="text" id="srvName" required placeholder="Ваше имя" class="w-full px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-medium focus:outline-none focus:border-[#C26D3A]" />
+            <input type="tel" id="srvPhone" required placeholder="+7 (___) ___-__-__" class="w-full px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-medium focus:outline-none focus:border-[#C26D3A]" />
+            <input type="date" id="srvDate" value="${state.checkIn}" class="w-full px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-medium focus:outline-none focus:border-[#C26D3A]" />
+            <button type="submit" class="w-full py-3 rounded-xl bg-[#C26D3A] hover:bg-[#A85B2E] text-white text-xs font-bold transition shadow-sm">
+              Отправить заявку
+            </button>
+          </form>
+        `;
+        modal.classList.remove('hidden');
+        document.getElementById('serviceForm').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('srvName').value.trim();
+          body.innerHTML = `
+            <div class="py-5 text-center space-y-3">
+              <div class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 mx-auto flex items-center justify-center">
+                <i data-lucide="check" class="w-6 h-6"></i>
+              </div>
+              <h4 class="font-extrabold text-base text-zinc-900">Заявка отправлена</h4>
+              <p class="text-xs text-stone-500 leading-relaxed">${name}, в рабочей версии MAX-бота администратор сразу получит уведомление и свяжется с вами по услуге «${serviceName}».</p>
+              <button type="button" id="doneModalBtn" class="w-full py-2.5 rounded-xl bg-zinc-900 text-white text-xs font-bold">Готово</button>
+            </div>
+          `;
+          document.getElementById('doneModalBtn').addEventListener('click', closeBookingModal);
+          if (window.lucide) lucide.createIcons();
+        });
+        if (window.lucide) lucide.createIcons();
+        return;
+      }
+
+      const apt = APARTMENTS.find(a => a.id === aptId) || null;
+      const nights = getNights();
+      title.textContent = apt ? `Бронь: ${apt.code}` : 'Подбор квартиры';
+      sub.textContent = `${state.checkIn} → ${state.checkOut} • ${nights > 0 ? pluralNights(nights) : 'даты уточнить'} • ${state.guests} гост.`;
+
+      const aptOptions = APARTMENTS.map(a => `<option value="${a.id}" ${apt && apt.id === a.id ? 'selected' : ''}>${a.code} — ${a.address} (до ${a.maxGuests} гостей)</option>`).join('');
+
+      body.innerHTML = `
+        <form id="bookingForm" class="space-y-3">
+          <label class="block">
+            <span class="text-[11px] font-semibold text-stone-500">Квартира</span>
+            <select id="bkApt" class="mt-1 w-full px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-semibold focus:outline-none focus:border-[#C26D3A]">
+              <option value="any" ${!apt ? 'selected' : ''}>Любая свободная квартира</option>
+              ${aptOptions}
+            </select>
+          </label>
+          <div class="grid grid-cols-2 gap-2">
+            <label class="block">
+              <span class="text-[11px] font-semibold text-stone-500">Заезд</span>
+              <input type="date" id="bkIn" value="${state.checkIn}" required class="mt-1 w-full px-2.5 py-2 rounded-xl bg-stone-50 border border-stone-200 text-xs font-semibold focus:outline-none focus:border-[#C26D3A]" />
+            </label>
+            <label class="block">
+              <span class="text-[11px] font-semibold text-stone-500">Выезд</span>
+              <input type="date" id="bkOut" value="${state.checkOut}" required class="mt-1 w-full px-2.5 py-2 rounded-xl bg-stone-50 border border-stone-200 text-xs font-semibold focus:outline-none focus:border-[#C26D3A]" />
+            </label>
+          </div>
+          <label class="block">
+            <span class="text-[11px] font-semibold text-stone-500">Программа лояльности</span>
+            <select id="bkLoyalty" class="mt-1 w-full px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-semibold focus:outline-none focus:border-[#C26D3A]">
+              <option value="0">Первый визит в iГости</option>
+              <option value="5">2-й визит — скидка 5%</option>
+              <option value="10">3-й и более визит — скидка 10%</option>
+            </select>
+          </label>
+          <input type="text" id="bkName" required placeholder="Ваше имя" class="w-full px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-medium focus:outline-none focus:border-[#C26D3A]" />
+          <input type="tel" id="bkPhone" required placeholder="+7 (___) ___-__-__" class="w-full px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-medium focus:outline-none focus:border-[#C26D3A]" />
+          <label class="flex items-start gap-2 text-[11px] text-stone-500">
+            <input type="checkbox" required class="mt-0.5 accent-[#C26D3A]" />
+            <span>Согласен на обработку персональных данных</span>
+          </label>
+          <div class="p-2.5 rounded-xl bg-stone-100 text-[11px] text-stone-600 flex items-start gap-2">
+            <i data-lucide="calendar-check" class="w-4 h-4 text-[#C26D3A] shrink-0 mt-0.5"></i>
+            <span>Нажмите «Открыть HomeReserve» ниже для онлайн-брони с реальными ценами и занятостью, либо отправьте быструю заявку.</span>
+          </div>
+          <div class="grid grid-cols-1 gap-2">
+            <a href="https://homereserve.ru/dk4VgwZI69" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-3 rounded-xl bg-[#C26D3A] hover:bg-[#A85B2E] text-white text-xs font-bold transition shadow-sm flex items-center justify-center gap-1.5">
+              <span>Открыть модуль бронирования (HomeReserve)</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+            <button type="submit" class="w-full py-2.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-white text-xs font-bold transition">
+              Оставить заявку на обратную связь
+            </button>
+          </div>
+        </form>
+      `;
+
+      modal.classList.remove('hidden');
+      document.getElementById('bookingForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const selId = document.getElementById('bkApt').value;
+        const chosenApt = APARTMENTS.find(a => a.id === selId);
+        const name = document.getElementById('bkName').value.trim();
+        const loyalty = document.getElementById('bkLoyalty').value;
+        const ci = document.getElementById('bkIn').value;
+        const co = document.getElementById('bkOut').value;
+        const botLink = chosenApt ? chosenApt.botUrl : 'https://max.ru/id771001284350_bot';
+        const loyaltyNote = loyalty !== '0' ? ` (учтена скидка лояльности −${loyalty}%)` : '';
+
+        body.innerHTML = `
+          <div class="py-4 text-center space-y-3">
+            <div class="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 mx-auto flex items-center justify-center">
+              <i data-lucide="check-circle-2" class="w-6 h-6"></i>
+            </div>
+            <h4 class="font-extrabold text-base text-zinc-900">Заявка сформирована</h4>
+            <p class="text-xs text-stone-600 leading-relaxed">
+              ${name}, вы выбрали <strong>${chosenApt ? chosenApt.code : 'подбор любой свободной'}</strong> на даты <strong>${ci} → ${co}</strong>${loyaltyNote}.
+            </p>
+            <div class="space-y-2 pt-2">
+              <a href="${botLink}" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center justify-center gap-1.5">
+                <span>Перейти в «Гид гостя» (MAX)</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+              <button type="button" id="closeAfterSubmit" class="w-full py-2.5 rounded-xl bg-stone-100 text-stone-700 text-xs font-bold">
+                Закрыть
+              </button>
+            </div>
+          </div>
+        `;
+        document.getElementById('closeAfterSubmit').addEventListener('click', closeBookingModal);
+        if (window.lucide) lucide.createIcons();
+      });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function closeBookingModal() {
+      document.getElementById('bookingModal').classList.add('hidden');
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast('Телефон скопирован');
+        }).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('Телефон скопирован');
+      } catch (e) {
+        showToast('Не удалось скопировать');
+      }
+      document.body.removeChild(ta);
+    }
+
+    // Event bindings
+    document.getElementById('logoBtn').addEventListener('click', () => switchTab('apartments'));
+    document.getElementById('openFavoritesBtn').addEventListener('click', () => {
+      state.guestFilter = state.guestFilter === 'fav' ? 'all' : 'fav';
+      switchTab('apartments');
+      syncFilterChips();
+      renderApartments();
+    });
+
+    document.querySelectorAll('.nav-btn').forEach((btn) => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    document.getElementById('checkInInput').addEventListener('change', (e) => {
+      state.checkIn = e.target.value;
+      const coEl = document.getElementById('checkOutInput');
+      coEl.min = state.checkIn;
+      if (state.checkOut <= state.checkIn) {
+        const d = new Date(state.checkIn);
+        d.setDate(d.getDate() + 1);
+        state.checkOut = formatDateISO(d);
+        coEl.value = state.checkOut;
+      }
+      updateNightsLabel();
+    });
+
+    document.getElementById('checkOutInput').addEventListener('change', (e) => {
+      state.checkOut = e.target.value;
+      updateNightsLabel();
+    });
+
+    document.getElementById('guestsMinus').addEventListener('click', () => {
+      if (state.guests > 1) {
+        state.guests -= 1;
+        document.getElementById('guestsCount').textContent = String(state.guests);
+      }
+    });
+
+    document.getElementById('guestsPlus').addEventListener('click', () => {
+      if (state.guests < 4) {
+        state.guests += 1;
+        document.getElementById('guestsCount').textContent = String(state.guests);
+      }
+    });
+
+    document.getElementById('guestFilters').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-guest-filter]');
+      if (!btn) return;
+      state.guestFilter = btn.dataset.guestFilter;
+      syncFilterChips();
+      renderApartments();
+    });
+
+    document.getElementById('addressFilters').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-addr-filter]');
+      if (!btn) return;
+      state.addrFilter = btn.dataset.addrFilter;
+      syncFilterChips();
+      renderApartments();
+    });
+
+    document.getElementById('apartmentsList').addEventListener('click', (e) => {
+      const favBtn = e.target.closest('[data-fav-id]');
+      if (favBtn) {
+        e.stopPropagation();
+        toggleFavorite(favBtn.dataset.favId);
+        return;
+      }
+      const bookBtn = e.target.closest('[data-book-id]');
+      if (bookBtn) {
+        openBookingModal(bookBtn.dataset.bookId);
+        return;
+      }
+      const detailEl = e.target.closest('[data-detail-id]');
+      if (detailEl) {
+        openDetailModal(detailEl.dataset.detailId);
+      }
+    });
+
+    document.getElementById('detailModal').addEventListener('click', (e) => {
+      if (e.target.id === 'detailModal') closeDetailModal();
+    });
+
+    document.getElementById('bookingModal').addEventListener('click', (e) => {
+      if (e.target.id === 'bookingModal') closeBookingModal();
+    });
+
+    document.getElementById('closeBookingModal').addEventListener('click', closeBookingModal);
+    document.getElementById('loyaltyBookBtn').addEventListener('click', () => openBookingModal(null));
+
+    document.querySelectorAll('.service-req-btn').forEach((btn) => {
+      btn.addEventListener('click', () => openBookingModal(null, btn.dataset.service));
+    });
+
+    document.getElementById('copyPhoneBtn').addEventListener('click', () => copyText('+7 (927) 337-94-36'));
+
+    document.getElementById('callbackForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      showToast('Запрос на обратный звонок отправлен (макет)');
+      e.target.reset();
+    });
+
+    // Init
+    initDates();
+    updateFavBadge();
+    renderApartments();
+    renderGuideLinks();
+    if (window.lucide) lucide.createIcons();
+  </script>
+</body>
+</html>
