@@ -3,16 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Снять квартиру посуточно в Уфе от собственника — iГости | Без комиссии</title>
-  <meta name="description" content="Квартиры и студии посуточно в центре Уфы (Советский район) от собственника iГости. Бесконтактное заселение 24/7, Wi-Fi, отчётные документы, залог 2 500 ₽. Онлайн-бронь без комиссий." />
-  <meta name="robots" content="index, follow" />
+  <title>Квартиры посуточно в Уфе от собственника — iГости</title>
+  <meta name="description" content="5 квартир и студий посуточно в центре Уфы (Советский район) от собственника. Заселение 24/7, Wi-Fi, отчётные документы, залог 2 500 ₽. Бронь без комиссий." />
+  <meta name="robots" content="noindex, follow" />
   <link rel="canonical" href="https://igosti.ru/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%236D1A36'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-size='34' font-weight='700' fill='%23FFFFFF'%3Ei%3C/text%3E%3C/svg%3E" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ru_RU" />
   <meta property="og:site_name" content="iГости" />
-  <meta property="og:title" content="Снять квартиру посуточно в Уфе от собственника — iГости" />
+  <meta property="og:title" content="Квартиры посуточно в Уфе от собственника — iГости" />
   <meta property="og:description" content="5 дизайнерских квартир и студий посуточно в центре Уфы. Самозаселение 24/7, отчётные документы, скидки 5–10% постоянным гостям." />
   <meta property="og:url" content="https://igosti.ru/" />
+  <meta property="og:image" content="https://ufakvartira.github.io/igosti-miniapp/images/grand-grand.webp" />
   <script type="application/ld+json">
   {
   "@context": "https://schema.org",
@@ -20,6 +22,8 @@
   "name": "iГости — Квартиры посуточно в Уфе",
   "description": "Квартиры и студии посуточно в центре Уфы (Советский район) от собственника без посредников и скрытых комиссий. Бесконтактное заселение 24/7, Wi-Fi, отчётные документы.",
   "url": "https://igosti.ru/",
+  "image": "https://ufakvartira.github.io/igosti-miniapp/images/grand-grand.webp",
+  "priceRange": "₽₽",
   "telephone": "+7-927-337-94-36",
   "email": "ufakvartiravip@gmail.com",
   "address": {
@@ -113,7 +117,7 @@
           <i data-lucide="heart" class="w-4 h-4"></i>
           <span id="favBadge" class="hidden absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-[#7A1B3C] text-white text-[10px] font-bold flex items-center justify-center">0</span>
         </button>
-        <a href="tel:+79273379436" class="w-9 h-9 rounded-full bg-zinc-900 text-white flex items-center justify-center hover:bg-zinc-800 transition" aria-label="Позвонить">
+        <a href="tel:+79273379436" class="w-9 h-9 rounded-full bg-zinc-900 text-white flex items-center justify-center hover:bg-zinc-800 transition" aria-label="Позвонить в iГости">
           <i data-lucide="phone" class="w-4 h-4"></i>
         </a>
       </div>
@@ -266,7 +270,7 @@
       <!-- TAB 2: SERVICES & LOYALTY -->
       <section id="tab-services" class="hidden fade-in px-4 pt-4 space-y-3.5">
         <div>
-          <h2 class="text-lg font-extrabold text-zinc-900">Привилегии</h2>
+          <h2 class="text-lg font-extrabold text-zinc-900">Скидки 5–10% и привилегии для гостей iГости</h2>
           <p class="text-xs text-stone-500 mt-0.5">Скидки постоянным гостям и преимущества прямого бронирования</p>
         </div>
 
@@ -393,6 +397,12 @@
             <input type="text" id="cbName" required placeholder="Ваше имя" class="w-full px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-medium focus:outline-none focus:border-[#7A1B3C]" />
             <input type="tel" id="cbPhone" required placeholder="+7 (___) ___-__-__" class="w-full px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-medium focus:outline-none focus:border-[#7A1B3C]" />
             <textarea id="cbNote" rows="2" placeholder="Пожелания по датам или квартире (необязательно)" class="w-full px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-medium focus:outline-none focus:border-[#7A1B3C] resize-none"></textarea>
+            <div id="noteChips" class="flex flex-wrap gap-1.5">
+              <button type="button" data-note="Ранний заезд" class="px-2.5 py-1 rounded-full bg-stone-100 hover:bg-rose-50 hover:text-[#7A1B3C] border border-stone-200 text-[11px] font-medium text-stone-600 transition">Ранний заезд</button>
+              <button type="button" data-note="Поздний выезд" class="px-2.5 py-1 rounded-full bg-stone-100 hover:bg-rose-50 hover:text-[#7A1B3C] border border-stone-200 text-[11px] font-medium text-stone-600 transition">Поздний выезд</button>
+              <button type="button" data-note="С детьми" class="px-2.5 py-1 rounded-full bg-stone-100 hover:bg-rose-50 hover:text-[#7A1B3C] border border-stone-200 text-[11px] font-medium text-stone-600 transition">С детьми</button>
+              <button type="button" data-note="Отчётные документы" class="px-2.5 py-1 rounded-full bg-stone-100 hover:bg-rose-50 hover:text-[#7A1B3C] border border-stone-200 text-[11px] font-medium text-stone-600 transition">Отчётные документы</button>
+            </div>
             <label class="flex items-start gap-2 text-[11px] text-stone-500">
               <input type="checkbox" id="cbConsent" required class="mt-0.5 accent-[#7A1B3C]" />
               <span>Согласен на обработку персональных данных в соответствии с политикой конфиденциальности</span>
@@ -448,6 +458,14 @@
         </div>
       </section>
 
+      <footer class="px-4 pt-6 pb-4 text-center text-[11px] text-stone-400 space-y-1">
+        <p class="font-semibold text-stone-500">iГости — квартиры и студии посуточно в Уфе (Советский район)</p>
+        <p>Подходит для командировки и отдыха · рядом ж/д вокзал и выезд в аэропорт · отчётные документы</p>
+        <p>
+          <a href="https://igosti.ru/" target="_blank" rel="noopener" class="underline hover:text-[#6D1A36] transition">Официальный сайт igosti.ru</a>
+          · <a href="tel:+79273379436" class="hover:text-[#6D1A36] transition">+7 (927) 337-94-36</a>
+        </p>
+      </footer>
     </main>
 
     <!-- Floating Glass Pill Bottom Navigation (2026 Trend) -->
@@ -1348,14 +1366,17 @@
       modal.classList.remove('hidden');
       document.getElementById('bookingForm').addEventListener('submit', async (e) => {
         e.preventDefault();
+        const phoneEl = document.getElementById('bkPhone');
+        if (!isCompleteRuPhone(phoneEl)) return;
         const btn = e.target.querySelector('button[type="submit"]');
         const prevText = btn ? btn.textContent : '';
         if (btn) { btn.disabled = true; btn.textContent = 'Отправляем заявку...'; }
 
         const selId = document.getElementById('bkApt').value;
         const chosenApt = APARTMENTS.find(a => a.id === selId);
-        const name = document.getElementById('bkName').value.trim();
-        const phone = document.getElementById('bkPhone').value.trim();
+        const name = formatGuestName(document.getElementById('bkName').value).trim();
+        const phone = phoneEl.value.trim();
+        saveGuestProfile(name, phone);
         const loyalty = document.getElementById('bkLoyalty').value;
         const ci = document.getElementById('bkIn').value;
         const co = document.getElementById('bkOut').value;
@@ -1532,17 +1553,182 @@
       btn.addEventListener('click', () => openBookingModal(null, btn.dataset.service));
     });
 
+
+    // === SMART RU PHONE MASK (+7 auto-prefix) ===
+    function formatRuPhone(raw) {
+      let d = String(raw || '').replace(/\D/g, '');
+      if (!d) return '';
+      if (d[0] === '8') d = '7' + d.slice(1);
+      else if (d[0] !== '7') d = '7' + d;
+      d = d.slice(0, 11);
+      let res = '+7';
+      if (d.length > 1) res += ' (' + d.slice(1, 4);
+      if (d.length >= 4) res += ')';
+      if (d.length > 4) res += ' ' + d.slice(4, 7);
+      if (d.length > 7) res += '-' + d.slice(7, 9);
+      if (d.length > 9) res += '-' + d.slice(9, 11);
+      return res;
+    }
+    document.addEventListener('focusin', (e) => {
+      const inp = e.target;
+      if (inp && inp.matches && inp.matches('input[type="tel"]')) {
+        inp.setAttribute('inputmode', 'tel');
+        inp.setAttribute('autocomplete', 'tel');
+        if (!inp.value.trim()) inp.value = '+7 (';
+      }
+    });
+    document.addEventListener('input', (e) => {
+      const inp = e.target;
+      if (inp && inp.matches && inp.matches('input[type="tel"]')) {
+        inp.value = formatRuPhone(inp.value);
+      }
+    });
+    document.addEventListener('focusout', (e) => {
+      const inp = e.target;
+      if (inp && inp.matches && inp.matches('input[type="tel"]')) {
+        const d = inp.value.replace(/\D/g, '');
+        if (d.length <= 1) inp.value = '';
+      }
+    });
+    document.addEventListener('keydown', (e) => {
+      const inp = e.target;
+      if (e.key === 'Backspace' && inp && inp.matches && inp.matches('input[type="tel"]') && inp.value === '+7 (') {
+        inp.value = '';
+        e.preventDefault();
+      }
+    });
+
+
+    // === SMART FORM HELPERS (name, phone validation, dates, profile, chips) ===
+    const GUEST_PROFILE_KEY = 'igosti_guest_profile_v1';
+    function loadGuestProfile() {
+      try { return JSON.parse(localStorage.getItem(GUEST_PROFILE_KEY) || '{}') || {}; }
+      catch { return {}; }
+    }
+    function saveGuestProfile(name, phone) {
+      try { localStorage.setItem(GUEST_PROFILE_KEY, JSON.stringify({ name: name || '', phone: phone || '' })); }
+      catch {}
+    }
+    function applyGuestProfile() {
+      const p = loadGuestProfile();
+      if (p.name) {
+        ['cbName', 'bkName', 'srvName'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el && !el.value) el.value = p.name;
+        });
+      }
+      if (p.phone) {
+        ['cbPhone', 'bkPhone', 'srvPhone'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el && !el.value) el.value = formatRuPhone(p.phone);
+        });
+      }
+    }
+    function formatGuestName(raw) {
+      return String(raw || '')
+        .replace(/[0-9]/g, '')
+        .replace(/\s{2,}/g, ' ')
+        .replace(/(^|[\s-])([a-zа-яё])/gi, (m, sep, ch) => sep + ch.toUpperCase());
+    }
+    function isCompleteRuPhone(el) {
+      if (!el) return true;
+      const digits = String(el.value || '').replace(/\D/g, '');
+      const ok = digits.length === 11;
+      el.classList.toggle('border-rose-500', !ok);
+      el.classList.toggle('ring-2', !ok);
+      el.classList.toggle('ring-rose-200', !ok);
+      if (!ok) {
+        el.focus();
+        showToast('Введите полный номер телефона (+7 ...)');
+      }
+      return ok;
+    }
+    function todayISO() {
+      const d = new Date();
+      return d.toISOString().slice(0, 10);
+    }
+    function addDaysISO(iso, days) {
+      if (!iso) return '';
+      const d = new Date(iso + 'T12:00:00');
+      if (isNaN(d.getTime())) return '';
+      d.setDate(d.getDate() + days);
+      return d.toISOString().slice(0, 10);
+    }
+    function enforceDatePair(inId, outId) {
+      const inEl = document.getElementById(inId);
+      const outEl = document.getElementById(outId);
+      if (!inEl || !outEl) return;
+      const minDay = todayISO();
+      inEl.min = minDay;
+      if (inEl.value && inEl.value < minDay) inEl.value = minDay;
+      const minOut = addDaysISO(inEl.value || minDay, 1);
+      outEl.min = minOut;
+      if (!outEl.value || outEl.value <= (inEl.value || minDay)) {
+        outEl.value = minOut;
+      }
+    }
+
+    // Name auto-capitalize + strip digits (delegated for modals too)
+    document.addEventListener('input', (e) => {
+      const inp = e.target;
+      if (inp && inp.matches && inp.matches('#cbName, #bkName, #srvName')) {
+        const cur = inp.value;
+        const next = formatGuestName(cur);
+        if (cur !== next) inp.value = next;
+      }
+      if (inp && inp.matches && inp.matches('input[type="tel"]')) {
+        inp.classList.remove('border-rose-500', 'ring-2', 'ring-rose-200');
+      }
+    });
+
+    // Smart date enforcement (delegated for main bar & booking modal)
+    document.addEventListener('change', (e) => {
+      const id = e.target && e.target.id;
+      if (id === 'checkIn' || id === 'checkOut') enforceDatePair('checkIn', 'checkOut');
+      if (id === 'bkIn' || id === 'bkOut') enforceDatePair('bkIn', 'bkOut');
+    });
+
+    // Quick-note chips in callback form
+    const noteChipsEl = document.getElementById('noteChips');
+    if (noteChipsEl) {
+      noteChipsEl.addEventListener('click', (e) => {
+        const chip = e.target.closest('[data-note]');
+        if (!chip) return;
+        const ta = document.getElementById('cbNote');
+        if (!ta) return;
+        const phrase = chip.dataset.note;
+        const val = ta.value.trim();
+        if (!val.toLowerCase().includes(phrase.toLowerCase())) {
+          ta.value = val ? `${val}, ${phrase}` : phrase;
+        }
+        ta.focus();
+      });
+    }
+
+    // Auto-fill saved guest profile & min dates on load and when modal opens
+    applyGuestProfile();
+    enforceDatePair('checkIn', 'checkOut');
+    const modalObserver = new MutationObserver(() => {
+      applyGuestProfile();
+      enforceDatePair('bkIn', 'bkOut');
+    });
+    const bmBody = document.getElementById('bookingModalBody');
+    if (bmBody) modalObserver.observe(bmBody, { childList: true });
+
     document.getElementById('copyPhoneBtn').addEventListener('click', () => copyText('+7 (927) 337-94-36'));
 
     document.getElementById('callbackForm').addEventListener('submit', async (e) => {
       e.preventDefault();
+      const phoneEl = document.getElementById('cbPhone');
+      if (!isCompleteRuPhone(phoneEl)) return;
       const btn = e.target.querySelector('button[type="submit"]');
       const prevText = btn ? btn.textContent : '';
       if (btn) { btn.disabled = true; btn.textContent = 'Отправляем...'; }
 
-      const name = document.getElementById('cbName').value.trim();
-      const phone = document.getElementById('cbPhone').value.trim();
+      const name = formatGuestName(document.getElementById('cbName').value).trim();
+      const phone = phoneEl.value.trim();
       const note = document.getElementById('cbNote').value.trim();
+      saveGuestProfile(name, phone);
 
       const res = await sendLead({
         type: 'callback',
