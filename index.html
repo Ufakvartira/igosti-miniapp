@@ -95,6 +95,106 @@
       from { opacity: 0; transform: translate(-50%, 16px); }
       to { opacity: 1; transform: translate(-50%, 0); }
     }
+  
+    /* 5-Photo Swipeable Gallery */
+    .ig-gallery { position: relative; overflow: hidden; }
+    .ig-gallery-track {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .ig-gallery-track::-webkit-scrollbar { display: none; }
+    .ig-gallery-slide {
+      flex: 0 0 100%;
+      width: 100%;
+      height: 100%;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+    }
+    .ig-gallery-dots {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      bottom: 42px;
+      display: flex;
+      gap: 5px;
+      z-index: 5;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.34);
+      backdrop-filter: blur(4px);
+    }
+    .ig-gallery-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.55);
+      transition: all 0.2s ease;
+    }
+    .ig-gallery-dot.active {
+      width: 16px;
+      background: #ffffff;
+    }
+    .ig-gallery-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 6;
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.88);
+      color: #18181b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+      border: 0;
+      cursor: pointer;
+    }
+    .ig-gallery-btn.prev { left: 8px; }
+    .ig-gallery-btn.next { right: 8px; }
+    .ig-gallery-counter {
+      position: absolute;
+      top: 10px;
+      right: 50px;
+      z-index: 6;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.58);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      backdrop-filter: blur(4px);
+    }
+    .ig-thumbs {
+      display: flex;
+      gap: 6px;
+      padding: 8px 16px 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .ig-thumbs::-webkit-scrollbar { display: none; }
+    .ig-thumb {
+      flex: 0 0 60px;
+      height: 45px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 2px solid transparent;
+      opacity: 0.65;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .ig-thumb.active {
+      border-color: #7A1B3C;
+      opacity: 1;
+    }
+    
   </style>
 </head>
 <body class="min-h-screen flex justify-center">
@@ -559,6 +659,7 @@
                 "checkOut": "до 12:00",
                 "badge": "Лоджия • Алиса",
                 "image": "images/zhkvartira.webp",
+                "gallery": [{"src": "images/gallery/zhkvartira/01-zhkvartira-gostinaya-spalnya-ufa-parkhomenko-156zh.webp", "alt": "Общий вид гостиной и спальни — квартира 46 м² посуточно в Уфе, ул. Пархоменко, 156Ж"}, {"src": "images/gallery/zhkvartira/02-spalnya-krovat-konditsioner-zhk-vidineevskiy.webp", "alt": "Спальня с двуспальной кроватью и кондиционером — ЖК Видинеевский, Уфа"}, {"src": "images/gallery/zhkvartira/08-kukhnya-goluboy-garnitur-dukhovka-kirpich.webp", "alt": "Кухня с гарнитуром, духовкой и техникой — квартира 46 м² посуточно, Советский район Уфы"}, {"src": "images/gallery/zhkvartira/13-vannaya-rakovina-reznoe-zerkalo-ufa.webp", "alt": "Ванная комната с раковиной и резным зеркалом — iГости, Уфа"}, {"src": "images/gallery/zhkvartira/15-dushevaya-kabina-tropicheskiy-dush-ufa.webp", "alt": "Душевая кабина с тропическим душем — квартира на Пархоменко, 156Ж, Уфа"}],
                 "botUrl": "https://max.ru/id771001284350_bot?start=apt_1",
                 "amenities": [
                       "Лоджия во двор",
@@ -633,6 +734,7 @@
                 "checkOut": "до 12:00",
                 "badge": "Лофт • Кофеварка",
                 "image": "images/zhstudiya.webp",
+                "gallery": [{"src": "images/gallery/zhstudiya/01-zhstudiya-loft-ufa-parkhomenko-156zh.webp", "alt": "Общий вид студии в стиле лофт 28 м² посуточно в Уфе, ул. Пархоменко, 156Ж"}, {"src": "images/gallery/zhstudiya/03-kovanaya-krovat-shkaf-kreslo-loft-ufa.webp", "alt": "Двуспальная кованая кровать и зона отдыха — студия лофт, Советский район Уфы"}, {"src": "images/gallery/zhstudiya/12-kukhnya-svch-kofevarka-plita-posutochno.webp", "alt": "Кухня с плитой, СВЧ и кофеваркой — студия лофт 28 м², Уфа"}, {"src": "images/gallery/zhstudiya/13-vannaya-krasnoe-reznoe-zerkalo-rakovina.webp", "alt": "Ванная комната с раковиной и зеркалом — iГости, Пархоменко 156Ж"}, {"src": "images/gallery/zhstudiya/16-sanuzel-installyatsiya-pod-derevo-ufa.webp", "alt": "Современный санузел с инсталляцией — студия в центре Уфы"}],
                 "botUrl": "https://max.ru/id771001284350_bot?start=apt_2",
                 "amenities": [
                       "Яндекс Алиса",
@@ -704,6 +806,7 @@
                 "checkOut": "до 12:00",
                 "badge": "2-комн. • Посудомойка",
                 "image": "images/grand-grand.webp",
+                "gallery": [{"src": "images/gallery/grand-grand/01-grand-dvukhmestnye-krovati-siniy-ufa.webp", "alt": "Спальня с двумя кроватями — квартира Grand 46 м² посуточно в Уфе, б-р Ибрагимова, 90/2"}, {"src": "images/gallery/grand-grand/02-grand-spalnya-dvuspalnaya-krovat-ufa.webp", "alt": "Вторая спальня с двуспальной кроватью — ЖК Гранд и Гранд, Советский район Уфы"}, {"src": "images/gallery/grand-grand/13-belaya-kukhnya-kholodilnik-svch-posutochno.webp", "alt": "Кухня с холодильником и СВЧ — квартира Grand посуточно в Уфе"}, {"src": "images/gallery/grand-grand/19-vannaya-rakovina-zerkalo-golubaya-plitka.webp", "alt": "Ванная комната с раковиной и зеркалом — б-р Ибрагимова, 90/2, Уфа"}, {"src": "images/gallery/grand-grand/20-vanna-dush-seraya-plitka-grand-ufa.webp", "alt": "Ванна и душ в квартире Grand — центр Уфы, iГости"}],
                 "botUrl": "https://max.ru/id771001284350_bot?start=apt_3",
                 "amenities": [
                       "Посудомоечная машина",
@@ -776,6 +879,7 @@
                 "checkOut": "до 13:00",
                 "badge": "Выезд до 13:00",
                 "image": "images/chernika.webp",
+                "gallery": [{"src": "images/gallery/chernika/01-chernika-studiya-krovat-kukhnya-ufa-parkhomenko-156a.webp", "alt": "Общий вид студии Черника 21 м² посуточно в Уфе, ул. Пархоменко, 156А"}, {"src": "images/gallery/chernika/02-chernika-dvuspalnaya-krovat-yarkiy-aktsent-ufa.webp", "alt": "Двуспальная кровать — скандинавская студия Черника, Советский район Уфы"}, {"src": "images/gallery/chernika/08-chernika-kukhnya-kholodilnik-moyka-posutochno.webp", "alt": "Кухня с холодильником и мойкой — студия Черника посуточно, Уфа"}, {"src": "images/gallery/chernika/14-chernika-vannaya-olivkovaya-plitka-rakovina.webp", "alt": "Ванная комната с раковиной — студия Черника, Пархоменко 156А"}, {"src": "images/gallery/chernika/16-chernika-vanna-dush-shtorka-igosti-ufa.webp", "alt": "Ванна и душ со шторкой — студия Черника, iГости Уфа"}],
                 "botUrl": "https://max.ru/id771001284350_bot?start=apt_4",
                 "amenities": [
                       "Стабильный Wi-Fi",
@@ -841,6 +945,7 @@
                 "checkOut": "до 13:00",
                 "badge": "Выезд до 13:00 • 1 гость",
                 "image": "images/olivka.webp",
+                "gallery": [{"src": "images/gallery/olivka/01-olivka-studiya-krovat-kukhnya-ufa-parkhomenko-156a.webp", "alt": "Общий вид студии Оливка 21 м² посуточно в Уфе, ул. Пархоменко, 156А"}, {"src": "images/gallery/olivka/02-olivka-dvuspalnaya-krovat-gorchichnyy-aktsent.webp", "alt": "Двуспальная кровать с ярким акцентом — студия Оливка, Советский район Уфы"}, {"src": "images/gallery/olivka/08-olivka-kukhnya-olivkovyy-garnitur-stolik.webp", "alt": "Кухня и обеденная зона — студия Оливка посуточно в Уфе"}, {"src": "images/gallery/olivka/16-olivka-vannaya-sinyaya-plitka-rakovina-zerkalo.webp", "alt": "Ванная комната с раковиной и зеркалом — студия Оливка, Пархоменко 156А"}, {"src": "images/gallery/olivka/17-olivka-vanna-dush-svetilniki-igosti-ufa.webp", "alt": "Ванна и душ в студии Оливка — iГости Уфа, Пархоменко 156А"}],
                 "botUrl": "https://max.ru/id771001284350_bot?start=apt_5",
                 "amenities": [
                       "Стабильный Wi-Fi",
@@ -1034,15 +1139,27 @@
         const topTags = apt.amenities.slice(0, 3).map(a => `<span class="px-2 py-0.5 rounded-md bg-stone-100 text-stone-600 text-[10px] font-medium">${a}</span>`).join('');
         return `
           <article class="bg-white rounded-3xl border border-rose-950/10 overflow-hidden shadow-[0_6px_22px_rgba(59,10,27,0.07)] pressable">
-            <div class="relative aspect-[4/3] bg-stone-200 cursor-pointer" data-detail-id="${apt.id}">
-              <img src="${apt.image}" alt="${apt.code} — ${apt.title}, посуточно в Уфе, ${apt.address}" width="1152" height="864" loading="lazy" class="w-full h-full object-cover" />
-              <div class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-[#6D1A36]/90 backdrop-blur-md text-amber-100 text-[10px] font-bold border border-white/20">
+            <div class="ig-gallery relative aspect-[4/3] bg-stone-200 cursor-pointer" data-gallery-id="card-${apt.id}">
+              <div class="ig-gallery-track" data-detail-id="${apt.id}">
+                ${(apt.gallery && apt.gallery.length ? apt.gallery : [{ src: apt.image, alt: `${apt.code} — ${apt.title}, посуточно в Уфе, ${apt.address}` }]).map((p, idx) => `
+                  <div class="ig-gallery-slide">
+                    <img src="${p.src}" alt="${p.alt}" width="1200" height="900" loading="${idx === 0 ? 'eager' : 'lazy'}" class="w-full h-full object-cover" />
+                  </div>
+                `).join('')}
+              </div>
+              <button type="button" class="ig-gallery-btn prev" data-gal-nav="-1" data-gal-target="card-${apt.id}" aria-label="Предыдущее фото">‹</button>
+              <button type="button" class="ig-gallery-btn next" data-gal-nav="1" data-gal-target="card-${apt.id}" aria-label="Следующее фото">›</button>
+              <span class="ig-gallery-counter" data-gal-counter="card-${apt.id}">1/${(apt.gallery && apt.gallery.length) || 1}</span>
+              <div class="ig-gallery-dots" data-gal-dots="card-${apt.id}">
+                ${(apt.gallery && apt.gallery.length ? apt.gallery : [1]).map((_, idx) => `<span class="ig-gallery-dot ${idx === 0 ? 'active' : ''}"></span>`).join('')}
+              </div>
+              <div class="absolute top-2.5 left-2.5 z-10 px-2.5 py-1 rounded-full bg-[#6D1A36]/90 backdrop-blur-md text-amber-100 text-[10px] font-bold border border-white/20">
                 ${apt.badge}
               </div>
-              <button type="button" data-fav-id="${apt.id}" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center shadow-sm" aria-label="В избранное">
+              <button type="button" data-fav-id="${apt.id}" class="absolute top-2.5 right-2.5 z-10 w-8 h-8 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center shadow-sm" aria-label="В избранное">
                 <i data-lucide="heart" class="w-4 h-4 ${isFav ? 'text-red-500 fill-red-500' : 'text-stone-700'}"></i>
               </button>
-              <div class="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between">
+              <div class="absolute bottom-2.5 left-2.5 right-2.5 z-10 flex items-center justify-between pointer-events-none">
                 <span class="px-2.5 py-1 rounded-lg bg-white/90 backdrop-blur-sm text-zinc-900 text-[11px] font-extrabold shadow-sm">
                   ${apt.code}
                 </span>
@@ -1129,14 +1246,33 @@
       const body = document.getElementById('detailBody');
       const footer = document.getElementById('detailFooter');
       body.innerHTML = `
-        <div class="relative aspect-[4/3] bg-stone-200">
-          <img src="${apt.image}" alt="${apt.code} — ${apt.title}, посуточно в Уфе, ${apt.address}" width="1152" height="864" loading="lazy" class="w-full h-full object-cover" />
-          <button type="button" id="closeDetailBtn" class="absolute top-3 left-3 w-9 h-9 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center text-zinc-900 shadow" aria-label="Закрыть">
+        <div class="ig-gallery relative aspect-[4/3] bg-stone-200" data-gallery-id="modal-${apt.id}">
+          <div class="ig-gallery-track">
+            ${(apt.gallery && apt.gallery.length ? apt.gallery : [{ src: apt.image, alt: `${apt.code} — ${apt.title}, посуточно в Уфе, ${apt.address}` }]).map((p, idx) => `
+              <div class="ig-gallery-slide">
+                <img src="${p.src}" alt="${p.alt}" width="1200" height="900" loading="${idx === 0 ? 'eager' : 'lazy'}" class="w-full h-full object-cover" />
+              </div>
+            `).join('')}
+          </div>
+          <button type="button" class="ig-gallery-btn prev" data-gal-nav="-1" data-gal-target="modal-${apt.id}" aria-label="Предыдущее фото">‹</button>
+          <button type="button" class="ig-gallery-btn next" data-gal-nav="1" data-gal-target="modal-${apt.id}" aria-label="Следующее фото">›</button>
+          <span class="ig-gallery-counter" data-gal-counter="modal-${apt.id}">1/${(apt.gallery && apt.gallery.length) || 1}</span>
+          <div class="ig-gallery-dots" style="bottom:12px" data-gal-dots="modal-${apt.id}">
+            ${(apt.gallery && apt.gallery.length ? apt.gallery : [1]).map((_, idx) => `<span class="ig-gallery-dot ${idx === 0 ? 'active' : ''}"></span>`).join('')}
+          </div>
+          <button type="button" id="closeDetailBtn" class="absolute top-3 left-3 z-10 w-9 h-9 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center text-zinc-900 shadow" aria-label="Закрыть">
             <i data-lucide="x" class="w-4 h-4"></i>
           </button>
-          <button type="button" id="detailFavBtn" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center shadow" aria-label="В избранное">
+          <button type="button" id="detailFavBtn" class="absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center shadow" aria-label="В избранное">
             <i data-lucide="heart" class="w-4 h-4 ${isFav ? 'text-red-500 fill-red-500' : 'text-stone-700'}"></i>
           </button>
+        </div>
+        <div class="ig-thumbs" data-gal-thumbs="modal-${apt.id}">
+          ${(apt.gallery && apt.gallery.length ? apt.gallery : [{ src: apt.image, alt: apt.title }]).map((p, idx) => `
+            <button type="button" class="ig-thumb ${idx === 0 ? 'active' : ''}" data-gal-goto="${idx}" data-gal-target="modal-${apt.id}" aria-label="Фото ${idx + 1}">
+              <img src="${p.src}" alt="${p.alt}" class="w-full h-full object-cover" loading="lazy" />
+            </button>
+          `).join('')}
         </div>
         <div class="p-4 space-y-4">
           <div>
@@ -1767,6 +1903,63 @@
     renderApartments();
     renderGuideLinks();
     if (window.lucide) lucide.createIcons();
+  </script>
+
+  <script>
+    (function () {
+      function syncGalleryUI(galId) {
+        const wrap = document.querySelector(`[data-gallery-id="${galId}"]`);
+        if (!wrap) return;
+        const track = wrap.querySelector('.ig-gallery-track');
+        if (!track || !track.clientWidth) return;
+        const total = track.querySelectorAll('.ig-gallery-slide').length;
+        const idx = Math.max(0, Math.min(total - 1, Math.round(track.scrollLeft / track.clientWidth)));
+        const counter = wrap.querySelector(`[data-gal-counter="${galId}"]`);
+        if (counter) counter.textContent = `${idx + 1}/${total}`;
+        wrap.querySelectorAll('.ig-gallery-dot').forEach((dot, i) => dot.classList.toggle('active', i === idx));
+        const thumbs = document.querySelector(`[data-gal-thumbs="${galId}"]`);
+        if (thumbs) {
+          thumbs.querySelectorAll('.ig-thumb').forEach((th, i) => th.classList.toggle('active', i === idx));
+        }
+      }
+
+      document.addEventListener('click', function (e) {
+        const navBtn = e.target.closest('[data-gal-nav]');
+        if (navBtn) {
+          e.stopPropagation();
+          e.preventDefault();
+          const galId = navBtn.dataset.galTarget;
+          const dir = parseInt(navBtn.dataset.galNav, 10);
+          const wrap = document.querySelector(`[data-gallery-id="${galId}"]`);
+          const track = wrap && wrap.querySelector('.ig-gallery-track');
+          if (!track || !track.clientWidth) return;
+          const total = track.querySelectorAll('.ig-gallery-slide').length;
+          const cur = Math.round(track.scrollLeft / track.clientWidth);
+          const next = (cur + dir + total) % total;
+          track.scrollTo({ left: next * track.clientWidth, behavior: 'smooth' });
+          return;
+        }
+        const thumbBtn = e.target.closest('[data-gal-goto]');
+        if (thumbBtn) {
+          e.stopPropagation();
+          e.preventDefault();
+          const galId = thumbBtn.dataset.galTarget;
+          const idx = parseInt(thumbBtn.dataset.galGoto, 10);
+          const wrap = document.querySelector(`[data-gallery-id="${galId}"]`);
+          const track = wrap && wrap.querySelector('.ig-gallery-track');
+          if (track && track.clientWidth) {
+            track.scrollTo({ left: idx * track.clientWidth, behavior: 'smooth' });
+          }
+        }
+      }, true);
+
+      document.addEventListener('scroll', function (e) {
+        const track = e.target;
+        if (!track || !track.classList || !track.classList.contains('ig-gallery-track')) return;
+        const wrap = track.closest('[data-gallery-id]');
+        if (wrap) syncGalleryUI(wrap.dataset.galleryId);
+      }, true);
+    })();
   </script>
 </body>
 </html>
