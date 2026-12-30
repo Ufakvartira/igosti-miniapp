@@ -1463,10 +1463,12 @@
             <label class="block">
               <span class="text-[11px] font-semibold text-stone-500">Заезд</span>
               <input type="date" id="bkIn" value="${state.checkIn}" required class="mt-1 w-full px-2.5 py-2 rounded-xl bg-stone-50 border border-stone-200 text-xs font-semibold focus:outline-none focus:border-[#7A1B3C]" />
+              <span id="bkInRule" class="block mt-1 px-1 text-[10px] font-semibold text-[#7A1B3C]">${apt ? `По правилам: ${apt.checkIn}` : 'с 14:00 или с 15:00'}</span>
             </label>
             <label class="block">
               <span class="text-[11px] font-semibold text-stone-500">Выезд</span>
               <input type="date" id="bkOut" value="${state.checkOut}" required class="mt-1 w-full px-2.5 py-2 rounded-xl bg-stone-50 border border-stone-200 text-xs font-semibold focus:outline-none focus:border-[#7A1B3C]" />
+              <span id="bkOutRule" class="block mt-1 px-1 text-[10px] font-semibold text-[#7A1B3C]">${apt ? `По правилам: ${apt.checkOut}` : 'до 12:00 или до 13:00'}</span>
             </label>
           </div>
           <label class="block">
@@ -1499,6 +1501,18 @@
         </form>
       `;
 
+      const bkAptEl = document.getElementById('bkApt');
+      if (bkAptEl) {
+        const updateRules = () => {
+          const cur = APARTMENTS.find(a => a.id === bkAptEl.value);
+          const inR = document.getElementById('bkInRule');
+          const outR = document.getElementById('bkOutRule');
+          if (inR) inR.textContent = cur ? `По правилам: ${cur.checkIn}` : 'с 14:00 или с 15:00';
+          if (outR) outR.textContent = cur ? `По правилам: ${cur.checkOut}` : 'до 12:00 или до 13:00';
+        };
+        bkAptEl.addEventListener('change', updateRules);
+        updateRules();
+      }
       modal.classList.remove('hidden');
       document.getElementById('bookingForm').addEventListener('submit', async (e) => {
         e.preventDefault();
@@ -1690,17 +1704,16 @@
     });
 
 
-    // === SMART RU PHONE MASK (+7 auto-prefix) ===
+    // === SMART RU PHONE MASK (+7 auto-prefix, smooth Backspace) ===
     function formatRuPhone(raw) {
       let d = String(raw || '').replace(/\D/g, '');
       if (!d) return '';
       if (d[0] === '8') d = '7' + d.slice(1);
       else if (d[0] !== '7') d = '7' + d;
       d = d.slice(0, 11);
-      let res = '+7';
-      if (d.length > 1) res += ' (' + d.slice(1, 4);
-      if (d.length >= 4) res += ')';
-      if (d.length > 4) res += ' ' + d.slice(4, 7);
+      if (d.length <= 1) return '+7 (';
+      let res = '+7 (' + d.slice(1, 4);
+      if (d.length > 4) res += ') ' + d.slice(4, 7);
       if (d.length > 7) res += '-' + d.slice(7, 9);
       if (d.length > 9) res += '-' + d.slice(9, 11);
       return res;
@@ -1711,26 +1724,49 @@
         inp.setAttribute('inputmode', 'tel');
         inp.setAttribute('autocomplete', 'tel');
         if (!inp.value.trim()) inp.value = '+7 (';
+        inp.dataset.prevDigits = inp.value.replace(/\D/g, '');
       }
+    });
+    document.addEventListener('keydown', (e) => {
+      const inp = e.target;
+      if (e.key !== 'Backspace' || !inp || !inp.matches || !inp.matches('input[type="tel"]')) return;
+      const start = inp.selectionStart;
+      const end = inp.selectionEnd;
+      if (start !== end || start === null) return;
+      const val = inp.value;
+      const prevChar = val[start - 1] || '';
+      if (/^\d$/.test(prevChar) && start > 3) return; // normal digit delete
+      e.preventDefault();
+      const digitsBefore = val.slice(0, start).replace(/\D/g, '');
+      const allDigits = val.replace(/\D/g, '');
+      if (allDigits.length <= 1 || digitsBefore.length <= 1) {
+        inp.value = '';
+        inp.dataset.prevDigits = '';
+        return;
+      }
+      // Remove the last digit before the mask separator
+      const delIdx = digitsBefore.length - 1;
+      const nextDigits = allDigits.slice(0, delIdx) + allDigits.slice(delIdx + 1);
+      inp.value = formatRuPhone(nextDigits);
+      inp.dataset.prevDigits = inp.value.replace(/\D/g, '');
     });
     document.addEventListener('input', (e) => {
       const inp = e.target;
-      if (inp && inp.matches && inp.matches('input[type="tel"]')) {
-        inp.value = formatRuPhone(inp.value);
+      if (!inp || !inp.matches || !inp.matches('input[type="tel"]')) return;
+      let d = inp.value.replace(/\D/g, '');
+      const prevD = inp.dataset.prevDigits || '';
+      // Mobile soft-keyboard fallback: deleting ')' or '-' without dropping a digit
+      if (e.inputType === 'deleteContentBackward' && d.length === prevD.length && d.length > 1) {
+        d = d.slice(0, -1);
       }
+      inp.value = d.length === 0 ? '' : formatRuPhone(d);
+      inp.dataset.prevDigits = inp.value.replace(/\D/g, '');
     });
     document.addEventListener('focusout', (e) => {
       const inp = e.target;
       if (inp && inp.matches && inp.matches('input[type="tel"]')) {
         const d = inp.value.replace(/\D/g, '');
         if (d.length <= 1) inp.value = '';
-      }
-    });
-    document.addEventListener('keydown', (e) => {
-      const inp = e.target;
-      if (e.key === 'Backspace' && inp && inp.matches && inp.matches('input[type="tel"]') && inp.value === '+7 (') {
-        inp.value = '';
-        e.preventDefault();
       }
     });
 
