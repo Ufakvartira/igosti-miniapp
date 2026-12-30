@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-30 16:00">
+  <shop>
+    <name>iГости — квартиры посуточно в Уфе</name>
+    <company>iГости</company>
+    <url>https://igosti.ru/</url>
+    <email>ufakvartiravip@gmail.com</email>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Посуточная аренда квартир в Уфе</category>
+    </categories>
+    <sets>
+      <set id="all">
+        <name>Квартиры посуточно в центре Уфы (Советский район)</name>
+        <url>https://igosti.ru/flats</url>
+      </set>
+      <set id="studio">
+        <name>Студии посуточно в Уфе от собственника</name>
+        <url>https://igosti.ru/flats</url>
+      </set>
+      <set id="flat1">
+        <name>1-комнатные квартиры посуточно в Уфе</name>
+        <url>https://igosti.ru/flats</url>
+      </set>
+      <set id="flat2">
+        <name>2-комнатные квартиры посуточно в Уфе</name>
+        <url>https://igosti.ru/flats</url>
+      </set>
+    </sets>
+    <offers>
+      <offer id="igosti-zhkvartira-46m2">
+        <name>Просторная дизайнерская квартира 46 м² посуточно в Уфе — Пархоменко, 156Ж</name>
+        <url>https://igosti.ru/prostornaya-dizaynerskaya-kvartira-46-m2-posutochno-v-ufe-parkhomenko-156zh</url>
+        <price from="true">2600</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <set-ids>all,flat1</set-ids>
+        <picture>https://app.igosti.ru/images/gallery/zhkvartira/01-zhkvartira-gostinaya-spalnya-ufa-parkhomenko-156zh.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/zhkvartira/02-spalnya-krovat-konditsioner-zhk-vidineevskiy.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/zhkvartira/08-kukhnya-goluboy-garnitur-dukhovka-kirpich.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/zhkvartira/13-vannaya-rakovina-reznoe-zerkalo-ufa.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/zhkvartira/15-dushevaya-kabina-tropicheskiy-dush-ufa.webp</picture>
+        <vendor>iГости</vendor>
+        <description>Просторная дизайнерская 1-комнатная квартира 46 м² посуточно в центре Уфы (Советский район, ЖК «Видинеевский»). До 4 гостей, тихая лоджия во двор, кондиционер, Wi-Fi, стиральная и сушильная машины, отчётные документы. Бесконтактный заезд 24/7 от собственника без комиссий.</description>
+        <param name="Конверсия">95</param>
+        <param name="Тип предложения">Аренда</param>
+        <param name="Посуточно">true</param>
+        <param name="Адрес">г. Уфа, Советский район, ул. Пархоменко, 156Ж</param>
+        <param name="Число комнат">1</param>
+        <param name="Площадь">46</param>
+        <param name="Этаж">2</param>
+        <param name="Число этажей">14</param>
+        <param name="Ремонт">Дизайнерский</param>
+        <param name="Включая коммунальные услуги">true</param>
+        <param name="Динамическое ценообразование">true</param>
+        <param name="Размещено агентом">false</param>
+        <param name="Телефон объекта">+7 (927) 337-94-36</param>
+        <param name="Сайт объекта">https://igosti.ru/</param>
+      </offer>
+      <offer id="igosti-zhstudiya-loft-28m2">
+        <name>Студия в стиле лофт 28 м² посуточно в Уфе — Пархоменко, 156Ж</name>
+        <url>https://igosti.ru/studiya-v-stile-loft-28-m2-posutochno-v-ufe-parkhomenko-156zh</url>
+        <price from="true">2400</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <set-ids>all,studio</set-ids>
+        <picture>https://app.igosti.ru/images/gallery/zhstudiya/01-zhstudiya-loft-ufa-parkhomenko-156zh.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/zhstudiya/03-kovanaya-krovat-shkaf-kreslo-loft-ufa.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/zhstudiya/12-kukhnya-svch-kofevarka-plita-posutochno.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/zhstudiya/13-vannaya-krasnoe-reznoe-zerkalo-rakovina.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/zhstudiya/16-sanuzel-installyatsiya-pod-derevo-ufa.webp</picture>
+        <vendor>iГости</vendor>
+        <description>Атмосферная студия в стиле лофт 28 м² посуточно в центре Уфы (Советский район, ЖК «Видинеевский»). До 3 гостей, кирпичная стена, своя кухня с техникой, полноценная ванная, отчётные документы. Бесконтактный заезд 24/7 от собственника без комиссий.</description>
+        <param name="Конверсия">90</param>
+        <param name="Тип предложения">Аренда</param>
+        <param name="Посуточно">true</param>
+        <param name="Адрес">г. Уфа, Советский район, ул. Пархоменко, 156Ж</param>
+        <param name="Число комнат">0</param>
+        <param name="Площадь">28</param>
+        <param name="Этаж">2</param>
+        <param name="Число этажей">14</param>
+        <param name="Ремонт">Дизайнерский</param>
+        <param name="Включая коммунальные услуги">true</param>
+        <param name="Динамическое ценообразование">true</param>
+        <param name="Размещено агентом">false</param>
+        <param name="Телефон объекта">+7 (927) 337-94-36</param>
+        <param name="Сайт объекта">https://igosti.ru/</param>
+      </offer>
+      <offer id="igosti-grand-46m2">
+        <name>Яркая квартира «Grand» 46 м² посуточно в Уфе — б-р Ибрагимова, 90/2</name>
+        <url>https://igosti.ru/yarkaya-kvartira-grand-46-m2-posutochno-v-ufe-b-r-ibragimova-902</url>
+        <price from="true">2900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <set-ids>all,flat2</set-ids>
+        <picture>https://app.igosti.ru/images/gallery/grand-grand/01-grand-dvukhmestnye-krovati-siniy-ufa.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/grand-grand/02-grand-spalnya-dvuspalnaya-krovat-ufa.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/grand-grand/13-belaya-kukhnya-kholodilnik-svch-posutochno.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/grand-grand/19-vannaya-rakovina-zerkalo-golubaya-plitka.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/grand-grand/20-vanna-dush-seraya-plitka-grand-ufa.webp</picture>
+        <vendor>iГости</vendor>
+        <description>Яркая дизайнерская 2-комнатная квартира «Grand» 46 м² посуточно в центре Уфы (Советский район, ЖК «Гранд и Гранд»). До 4 гостей, рядом парк Якутова и «Уфа-Арена», кухня с техникой, отчётные документы. Бесконтактный заезд 24/7 от собственника без комиссий.</description>
+        <param name="Конверсия">92</param>
+        <param name="Тип предложения">Аренда</param>
+        <param name="Посуточно">true</param>
+        <param name="Адрес">г. Уфа, Советский район, бульвар Ибрагимова, 90/2</param>
+        <param name="Число комнат">2</param>
+        <param name="Площадь">46</param>
+        <param name="Этаж">8</param>
+        <param name="Число этажей">33</param>
+        <param name="Ремонт">Дизайнерский</param>
+        <param name="Включая коммунальные услуги">true</param>
+        <param name="Динамическое ценообразование">true</param>
+        <param name="Размещено агентом">false</param>
+        <param name="Телефон объекта">+7 (927) 337-94-36</param>
+        <param name="Сайт объекта">https://igosti.ru/</param>
+      </offer>
+      <offer id="igosti-chernika-21m2">
+        <name>Скандинавская студия «Черника» 21 м² посуточно в Уфе — Пархоменко, 156А</name>
+        <url>https://igosti.ru/skandinavskaya-studiya-chernika-21-m2-posutochno-v-ufe-parkhomenko-156a</url>
+        <price from="true">1900</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <set-ids>all,studio</set-ids>
+        <picture>https://app.igosti.ru/images/gallery/chernika/01-chernika-studiya-krovat-kukhnya-ufa-parkhomenko-156a.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/chernika/02-chernika-dvuspalnaya-krovat-yarkiy-aktsent-ufa.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/chernika/08-chernika-kukhnya-kholodilnik-moyka-posutochno.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/chernika/14-chernika-vannaya-olivkovaya-plitka-rakovina.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/chernika/16-chernika-vanna-dush-shtorka-igosti-ufa.webp</picture>
+        <vendor>iГости</vendor>
+        <description>Стильная скандинавская студия «Черника» 21 м² посуточно в центре Уфы (Советский район, ЖК «Видинеевский»). До 2 гостей, своя кухня, ванная, Wi-Fi, отчётные документы. Бесконтактный заезд 24/7 от собственника без комиссий.</description>
+        <param name="Конверсия">88</param>
+        <param name="Тип предложения">Аренда</param>
+        <param name="Посуточно">true</param>
+        <param name="Адрес">г. Уфа, Советский район, ул. Пархоменко, 156А</param>
+        <param name="Число комнат">0</param>
+        <param name="Площадь">21</param>
+        <param name="Этаж">2</param>
+        <param name="Число этажей">25</param>
+        <param name="Ремонт">Дизайнерский</param>
+        <param name="Включая коммунальные услуги">true</param>
+        <param name="Динамическое ценообразование">true</param>
+        <param name="Размещено агентом">false</param>
+        <param name="Телефон объекта">+7 (927) 337-94-36</param>
+        <param name="Сайт объекта">https://igosti.ru/</param>
+      </offer>
+      <offer id="igosti-olivka-21m2">
+        <name>Дизайнерская студия «Оливка» 21 м² посуточно в Уфе — Пархоменко, 156А</name>
+        <url>https://igosti.ru/dizaynerskaya-studiya-olivka-21-m2-posutochno-v-ufe-parkhomenko-156a</url>
+        <price from="true">1600</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>1</categoryId>
+        <set-ids>all,studio</set-ids>
+        <picture>https://app.igosti.ru/images/gallery/olivka/01-olivka-studiya-krovat-kukhnya-ufa-parkhomenko-156a.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/olivka/02-olivka-dvuspalnaya-krovat-gorchichnyy-aktsent.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/olivka/08-olivka-kukhnya-olivkovyy-garnitur-stolik.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/olivka/16-olivka-vannaya-sinyaya-plitka-rakovina-zerkalo.webp</picture>
+        <picture>https://app.igosti.ru/images/gallery/olivka/17-olivka-vanna-dush-svetilniki-igosti-ufa.webp</picture>
+        <vendor>iГости</vendor>
+        <description>Дизайнерская студия «Оливка» 21 м² посуточно в центре Уфы (Советский район, ЖК «Видинеевский»). До 2 гостей, рядом кофейня Borisov, своя кухня, ванная, Wi-Fi, отчётные документы. Бесконтактный заезд 24/7 от собственника без комиссий.</description>
+        <param name="Конверсия">88</param>
+        <param name="Тип предложения">Аренда</param>
+        <param name="Посуточно">true</param>
+        <param name="Адрес">г. Уфа, Советский район, ул. Пархоменко, 156А</param>
+        <param name="Число комнат">0</param>
+        <param name="Площадь">21</param>
+        <param name="Этаж">2</param>
+        <param name="Число этажей">25</param>
+        <param name="Ремонт">Дизайнерский</param>
+        <param name="Включая коммунальные услуги">true</param>
+        <param name="Динамическое ценообразование">true</param>
+        <param name="Размещено агентом">false</param>
+        <param name="Телефон объекта">+7 (927) 337-94-36</param>
+        <param name="Сайт объекта">https://igosti.ru/</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
